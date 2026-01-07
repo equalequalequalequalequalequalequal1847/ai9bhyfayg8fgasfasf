@@ -1,0 +1,3275 @@
+-- ts file was generated at discord.gg/25ms
+
+
+repeat
+    wait()
+until game:IsLoaded()
+
+if not (hookmetamethod or (getnamecallmethod or newcclosure)) then
+    game:GetService('Players').LocalPlayer:Kick('Executor Is Currently Not Suported!')
+end
+
+local vu1 = loadstring(game:HttpGet([[https://raw.githubusercontent.com/krinckled/full/refs/heads/main/othercb]], true))()
+
+print("HI")
+
+local v2 = vu1:AddWindow('Rage')
+local v3 = vu1:AddWindow('Legit')
+local v4 = vu1:AddWindow('Visuals')
+local v5 = vu1:AddWindow('Skins')
+local v6 = vu1:AddWindow('Misc')
+local v7 = v2:AddSection('SilentAim', 'Left')
+local v8 = v2:AddSection('Weapon Mods', 'Left')
+local v9 = v2:AddSection('AntiAim', 'Right')
+local v10 = v3:AddSection('General', 'Left')
+local v11 = v3:AddSection('Aimbot Visuals', 'Right')
+local v12 = v3:AddSection('Aimbot Key', 'Right')
+local v13 = v4:AddSection('Main ESP Settings', 'Left')
+local v14 = v4:AddSection('Boxes Settings', 'Left')
+local v15 = v4:AddSection('Name Tags', 'Right')
+local v16 = v4:AddSection('Health Bars', 'Right')
+local v17 = v4:AddSection('Distance', 'Left')
+local v18 = v4:AddSection('Weapons', 'Left')
+local v19 = v4:AddSection('Entity ESP', 'Left')
+local v20 = v4:AddSection('Effects', 'Right')
+local v21 = v4:AddSection('View', 'Left')
+local v22 = v5:AddSection('IMPORTANT', 'Left')
+local v23 = v5:AddSection('Models', 'Left')
+local v24 = v5:AddSection('Other', 'Right')
+local v25 = v5:AddSection('Weapon Skins', 'Right')
+local v26 = v6:AddSection('Common', 'Left')
+
+v6:AddSection('Configs', 'Right')
+
+local v27 = v6:AddSection('Menu', 'Left')
+local v28 = v6:AddSection('IMPORTANT', 'Right')
+
+v28:AddLabel('THIS SECTION IS UNDER DEVELOPEMNT, MORE FEATURES SOON')
+v28:AddSeparateBar()
+
+local vu29 = workspace.CurrentCamera
+local vu30 = game:GetService('Players')
+local vu31 = vu30.LocalPlayer
+local vu32 = game:GetService('Workspace')
+local vu33 = vu32.CurrentCamera
+
+game:GetService('GuiService')
+
+local v34 = game:GetService('RunService')
+local _ = game.Lighting
+local v35 = vu31
+
+vu31.GetMouse(v35)
+
+local vu36 = game:GetService('UserInputService')
+
+game:GetService('TweenService')
+
+local _ = vu32.Ray_Ignore
+local vu37 = ColorSequence.new
+local _ = CFrame.new
+local vu38 = Color3.fromRGB
+local vu39 = Vector2.new
+local vu40 = Vector3.new
+local _ = vu30.GetPlayers
+
+getsenv(vu31.PlayerGui:WaitForChild('Client'))
+
+local vu41 = {
+    Sunset = {
+        SkyboxBk = 'http://www.roblox.com/asset/?id=458016711',
+        SkyboxDn = 'http://www.roblox.com/asset/?id=458016826',
+        SkyboxFt = 'http://www.roblox.com/asset/?id=458016532',
+        SkyboxLf = 'http://www.roblox.com/asset/?id=458016655',
+        SkyboxRt = 'http://www.roblox.com/asset/?id=458016782',
+        SkyboxUp = 'http://www.roblox.com/asset/?id=458016792',
+    },
+    ['Night Sky1'] = {
+        SkyboxBk = 'rbxassetid://48020371',
+        SkyboxDn = 'rbxassetid://48020144',
+        SkyboxFt = 'rbxassetid://48020234',
+        SkyboxLf = 'rbxassetid://48020211',
+        SkyboxRt = 'rbxassetid://48020254',
+        SkyboxUp = 'rbxassetid://48020383',
+    },
+    Evening = {
+        SkyboxLf = 'http://www.roblox.com/asset/?id=7950573918',
+        SkyboxBk = 'http://www.roblox.com/asset/?id=7950569153',
+        SkyboxDn = 'http://www.roblox.com/asset/?id=7950570785',
+        SkyboxFt = 'http://www.roblox.com/asset/?id=7950572449',
+        SkyboxRt = 'http://www.roblox.com/asset/?id=7950575055',
+        SkyboxUp = 'http://www.roblox.com/asset/?id=7950627627',
+    },
+    ['Purple Nebula'] = {
+        SkyboxBk = 'rbxassetid://159454299',
+        SkyboxDn = 'rbxassetid://159454296',
+        SkyboxFt = 'rbxassetid://159454293',
+        SkyboxLf = 'rbxassetid://159454286',
+        SkyboxRt = 'rbxassetid://159454300',
+        SkyboxUp = 'rbxassetid://159454288',
+    },
+    ['Night Sky2'] = {
+        SkyboxBk = 'rbxassetid://12064107',
+        SkyboxDn = 'rbxassetid://12064152',
+        SkyboxFt = 'rbxassetid://12064121',
+        SkyboxLf = 'rbxassetid://12063984',
+        SkyboxRt = 'rbxassetid://12064115',
+        SkyboxUp = 'rbxassetid://12064131',
+    },
+    ['Pink Daylight'] = {
+        SkyboxBk = 'rbxassetid://271042516',
+        SkyboxDn = 'rbxassetid://271077243',
+        SkyboxFt = 'rbxassetid://271042556',
+        SkyboxLf = 'rbxassetid://271042310',
+        SkyboxRt = 'rbxassetid://271042467',
+        SkyboxUp = 'rbxassetid://271077958',
+    },
+    ['Morning Glow'] = {
+        SkyboxBk = 'rbxassetid://1417494030',
+        SkyboxDn = 'rbxassetid://1417494146',
+        SkyboxFt = 'rbxassetid://1417494253',
+        SkyboxLf = 'rbxassetid://1417494402',
+        SkyboxRt = 'rbxassetid://1417494499',
+        SkyboxUp = 'rbxassetid://1417494643',
+    },
+    Chill = {
+        SkyboxBk = 'rbxassetid://5084575798',
+        SkyboxDn = 'rbxassetid://5084575916',
+        SkyboxFt = 'rbxassetid://5103949679',
+        SkyboxLf = 'rbxassetid://5103948542',
+        SkyboxRt = 'rbxassetid://5103948784',
+        SkyboxUp = 'rbxassetid://5084576400',
+    },
+    ['Setting Sun'] = {
+        SkyboxBk = 'rbxassetid://626460377',
+        SkyboxDn = 'rbxassetid://626460216',
+        SkyboxFt = 'rbxassetid://626460513',
+        SkyboxLf = 'rbxassetid://626473032',
+        SkyboxRt = 'rbxassetid://626458639',
+        SkyboxUp = 'rbxassetid://626460625',
+    },
+    ['Fade Blue'] = {
+        SkyboxBk = 'rbxassetid://153695414',
+        SkyboxDn = 'rbxassetid://153695352',
+        SkyboxFt = 'rbxassetid://153695452',
+        SkyboxLf = 'rbxassetid://153695320',
+        SkyboxRt = 'rbxassetid://153695383',
+        SkyboxUp = 'rbxassetid://153695471',
+    },
+    Twilight = {
+        SkyboxBk = 'rbxassetid://264908339',
+        SkyboxDn = 'rbxassetid://264907909',
+        SkyboxFt = 'rbxassetid://264909420',
+        SkyboxLf = 'rbxassetid://264909758',
+        SkyboxRt = 'rbxassetid://264908886',
+        SkyboxUp = 'rbxassetid://264907379',
+    },
+    ['Elegant Morning'] = {
+        SkyboxBk = 'rbxassetid://153767241',
+        SkyboxDn = 'rbxassetid://153767216',
+        SkyboxFt = 'rbxassetid://153767266',
+        SkyboxLf = 'rbxassetid://153767200',
+        SkyboxRt = 'rbxassetid://153767231',
+        SkyboxUp = 'rbxassetid://153767288',
+    },
+    Neptune = {
+        SkyboxBk = 'rbxassetid://218955819',
+        SkyboxDn = 'rbxassetid://218953419',
+        SkyboxFt = 'rbxassetid://218954524',
+        SkyboxLf = 'rbxassetid://218958493',
+        SkyboxRt = 'rbxassetid://218957134',
+        SkyboxUp = 'rbxassetid://218950090',
+    },
+    Redshift = {
+        SkyboxBk = 'rbxassetid://401664839',
+        SkyboxDn = 'rbxassetid://401664862',
+        SkyboxFt = 'rbxassetid://401664960',
+        SkyboxLf = 'rbxassetid://401664881',
+        SkyboxRt = 'rbxassetid://401664901',
+        SkyboxUp = 'rbxassetid://401664936',
+    },
+    ['Aesthetic Night'] = {
+        SkyboxBk = 'rbxassetid://1045964490',
+        SkyboxDn = 'rbxassetid://1045964368',
+        SkyboxFt = 'rbxassetid://1045964655',
+        SkyboxLf = 'rbxassetid://1045964655',
+        SkyboxRt = 'rbxassetid://1045964655',
+        SkyboxUp = 'rbxassetid://1045962969',
+    },
+}
+
+vu38(255, 0, 0)
+
+local _ = Enum.HumanoidStateType.None
+local _ = vu33.ViewportSize.Y - 90
+local vu42 = game:GetService('Players')
+local vu43 = game:GetService('RunService')
+local vu44 = vu42.LocalPlayer
+local vu45 = game:GetService('TextService')
+local vu46 = game:GetService('MarketplaceService')
+local v47 = Instance.new('ScreenGui')
+
+v47.Parent = game.CoreGui
+
+local vu48 = 'Unknown Game'
+
+pcall(function()
+    vu48 = vu46:GetProductInfo(game.PlaceId).Name
+end)
+
+local v49 = 'Z3US | ' .. vu48 .. ' | ' .. vu44.Name .. ' | 999 FPS '
+local v50 = vu45
+local v51 = vu45.GetTextSize(v50, v49, 14, Enum.Font.GothamBold, Vector2.new(1000, 30))
+local vu52 = Instance.new('Frame')
+
+vu52.Size = UDim2.new(0, v51.X + 20, 0, v51.Y + 10)
+vu52.Position = UDim2.new(0, 10, 0, 10)
+vu52.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+vu52.BackgroundTransparency = 0.2
+vu52.Parent = v47
+vu52.ClipsDescendants = true
+
+local v53 = Instance.new('UICorner')
+
+v53.CornerRadius = UDim.new(0, 8)
+v53.Parent = vu52
+
+local v54 = Instance.new('UIStroke', vu52)
+
+v54.Thickness = 2
+v54.Color = Color3.fromRGB(255, 255, 255)
+
+local v55 = Instance.new('UIGradient', v54)
+
+v55.Color = ColorSequence.new({
+    ColorSequenceKeypoint.new(0, Color3.fromRGB(85, 0, 255)),
+    ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 0, 0)),
+})
+v55.Rotation = 90
+
+local vu56 = Instance.new('TextLabel')
+
+vu56.Size = UDim2.new(1, 0, 1, 0)
+vu56.Text = v49
+vu56.TextColor3 = Color3.fromRGB(255, 255, 255)
+vu56.BackgroundTransparency = 1
+vu56.Font = Enum.Font.GothamBold
+vu56.TextSize = 14
+vu56.TextXAlignment = Enum.TextXAlignment.Left
+vu56.Position = UDim2.new(0, 10, 0, 0)
+vu56.Parent = vu52;
+(function()
+    local vu57 = tick()
+
+    vu43.RenderStepped:Connect(function()
+        local v58 = tick()
+        local v59 = math.floor(1 / (v58 - vu57))
+
+        vu57 = v58
+        vu56.Text = 'Z3US | ' .. vu48 .. ' | ' .. vu44.Name .. ' | FPS: ' .. tostring(v59) .. ' '
+    end)
+end)()
+
+local vu60 = game:GetService('UserInputService')
+local vu61 = nil
+local vu62 = nil
+local vu63 = nil
+local vu64 = nil
+
+vu52.InputBegan:Connect(function(pu65)
+    if pu65.UserInputType == Enum.UserInputType.MouseButton1 then
+        vu61 = true
+        vu63 = pu65.Position
+        vu64 = vu52.Position
+
+        pu65.Changed:Connect(function()
+            if pu65.UserInputState == Enum.UserInputState.End then
+                vu61 = false
+            end
+        end)
+    end
+end)
+vu52.InputChanged:Connect(function(p66)
+    if p66.UserInputType == Enum.UserInputType.MouseMovement then
+        vu62 = p66
+    end
+end)
+vu60.InputChanged:Connect(function(p67)
+    if p67 == vu62 and vu61 then
+        local v68 = p67.Position - vu63
+
+        vu52.Position = UDim2.new(vu64.X.Scale, vu64.X.Offset + v68.X, vu64.Y.Scale, vu64.Y.Offset + v68.Y)
+    end
+end)
+
+local _ = true
+local vu69 = {
+    BackgroundColor = Color3.fromRGB(30, 30, 30),
+    BackgroundTransparency = 0.2,
+    BorderGradient = {
+        Color3.fromRGB(85, 0, 255),
+        Color3.fromRGB(0, 0, 0),
+    },
+    TextColor = Color3.fromRGB(255, 255, 255),
+    Font = Enum.Font.GothamBold,
+    TitleSize = 14,
+    NameSize = 13,
+    CornerRadius = 8,
+    BorderThickness = 2,
+    MaxWidth = 200,
+    EntryHeight = 25,
+    Padding = 10,
+}
+local v70 = Instance.new('ScreenGui')
+
+v70.Name = 'Z3USSpectatorList'
+v70.Parent = game:GetService('CoreGui')
+v70.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+local vu71 = Instance.new('Frame')
+
+vu71.Name = 'Main'
+vu71.Parent = v70
+vu71.BackgroundColor3 = vu69.BackgroundColor
+vu71.BackgroundTransparency = vu69.BackgroundTransparency
+vu71.Position = UDim2.new(0.008, 0, 0.4, 0)
+vu71.Size = UDim2.new(0, vu69.MaxWidth, 0, 30)
+vu71.Visible = true
+
+local v72 = Instance.new('UICorner')
+
+v72.CornerRadius = UDim.new(0, vu69.CornerRadius)
+v72.Parent = vu71
+
+local v73 = Instance.new('UIStroke', vu71)
+
+v73.Thickness = vu69.BorderThickness
+v73.Color = Color3.fromRGB(255, 255, 255)
+
+local v74 = Instance.new('UIGradient', v73)
+
+v74.Color = ColorSequence.new({
+    ColorSequenceKeypoint.new(0, vu69.BorderGradient[1]),
+    ColorSequenceKeypoint.new(1, vu69.BorderGradient[2]),
+})
+v74.Rotation = 90
+
+local vu75 = Instance.new('TextLabel')
+
+vu75.Name = 'Spectators'
+vu75.Parent = vu71
+vu75.BackgroundTransparency = 1
+vu75.Size = UDim2.new(1, - vu69.Padding * 2, 0, 30)
+vu75.Position = UDim2.new(0, vu69.Padding, 0, 0)
+vu75.ZIndex = 2
+vu75.Font = vu69.Font
+vu75.Text = 'SPECTATORS'
+vu75.TextColor3 = vu69.TextColor
+vu75.TextSize = vu69.TitleSize
+vu75.TextXAlignment = Enum.TextXAlignment.Left
+vu75.TextTruncate = Enum.TextTruncate.AtEnd
+
+local vu76 = Instance.new('Frame')
+
+vu76.Name = 'ListContainer'
+vu76.Parent = vu71
+vu76.BackgroundTransparency = 1
+vu76.Position = UDim2.new(0, 0, 0, 30)
+vu76.Size = UDim2.new(1, 0, 0, 0)
+vu76.ClipsDescendants = true
+
+local vu77 = Instance.new('TextLabel')
+
+vu77.Name = 'Example'
+vu77.Parent = vu76
+vu77.BackgroundTransparency = 1
+vu77.Size = UDim2.new(1, - vu69.Padding * 2, 0, vu69.EntryHeight)
+vu77.Position = UDim2.new(0, vu69.Padding, 0, 0)
+vu77.Font = vu69.Font
+vu77.Text = 'PlayerName'
+vu77.Visible = false
+vu77.TextColor3 = vu69.TextColor
+vu77.TextSize = vu69.NameSize
+vu77.TextXAlignment = Enum.TextXAlignment.Left
+vu77.TextTruncate = Enum.TextTruncate.AtEnd
+
+local v78 = Instance.new('UIListLayout')
+
+v78.Parent = vu76
+v78.HorizontalAlignment = Enum.HorizontalAlignment.Left
+v78.SortOrder = Enum.SortOrder.LayoutOrder
+v78.Padding = UDim.new(0, 5)
+
+local function vu81(_)
+    local v79 = vu69.MaxWidth
+    local v80 = vu45:GetTextSize('SPECTATORS (99)', vu69.TitleSize, vu69.Font, Vector2.new(1000, 100)).X + vu69.Padding * 2
+
+    return math.max(v79, v80)
+end
+local function v103()
+    local function v89()
+        local v82 = vu42
+        local v83, v84, v85 = ipairs(v82:GetPlayers())
+        local v86 = {}
+
+        while true do
+            local v87
+
+            v85, v87 = v83(v84, v85)
+
+            if v85 == nil then
+                break
+            end
+            if v87 ~= vu44 and not v87.Character then
+                local v88 = v87:FindFirstChild('CameraCF')
+
+                if v88 and (v88.Value.Position - vu29.CFrame.Position).Magnitude < 10 then
+                    table.insert(v86, v87)
+                end
+            end
+        end
+
+        return v86
+    end
+
+    while wait(0.1) do
+        local v90 = vu76
+        local v91, v92, v93 = ipairs(v90:GetChildren())
+
+        while true do
+            local v94
+
+            v93, v94 = v91(v92, v93)
+
+            if v93 == nil then
+                break
+            end
+            if v94.Name ~= 'Example' and not v94:IsA('UIListLayout') then
+                v94:Destroy()
+            end
+        end
+
+        local v95 = v89()
+        local v96 = vu81(# v95)
+        local v97 = # v95 * (vu69.EntryHeight + 5)
+
+        vu71.Size = UDim2.new(0, v96, 0, 30 + v97)
+        vu76.Size = UDim2.new(1, 0, 0, v97)
+
+        if # v95 <= 0 then
+            vu75.Text = 'SPECTATORS'
+            vu71.Size = UDim2.new(0, v96, 0, 30)
+            vu76.Size = UDim2.new(1, 0, 0, 0)
+        else
+            vu75.Text = 'SPECTATORS (' .. # v95 .. ')'
+        end
+
+        local v98, v99, v100 = ipairs(v95)
+
+        while true do
+            local v101
+
+            v100, v101 = v98(v99, v100)
+
+            if v100 == nil then
+                break
+            end
+
+            local v102 = vu77:Clone()
+
+            v102.Parent = vu76
+            v102.Visible = true
+            v102.ZIndex = 2
+            v102.Name = v101.Name
+            v102.Text = ' ' .. v101.Name
+        end
+    end
+end
+
+local vu104 = nil
+local vu105 = nil
+local vu106 = nil
+local vu107 = nil
+
+vu71.InputBegan:Connect(function(pu108)
+    if pu108.UserInputType == Enum.UserInputType.MouseButton1 then
+        vu104 = true
+        vu106 = pu108.Position
+        vu107 = vu71.Position
+
+        pu108.Changed:Connect(function()
+            if pu108.UserInputState == Enum.UserInputState.End then
+                vu104 = false
+            end
+        end)
+    end
+end)
+vu71.InputChanged:Connect(function(p109)
+    if p109.UserInputType == Enum.UserInputType.MouseMovement then
+        vu105 = p109
+    end
+end)
+vu60.InputChanged:Connect(function(p110)
+    if p110 == vu105 and vu104 then
+        local v111 = p110.Position - vu106
+
+        vu71.Position = UDim2.new(vu107.X.Scale, vu107.X.Offset + v111.X, vu107.Y.Scale, vu107.Y.Offset + v111.Y)
+    end
+end)
+coroutine.wrap(v103)()
+
+local function vu113(p112)
+    return p112 and (p112.Character and (p112.Character.FindFirstChild(p112.Character, 'Humanoid') and p112.Character.Humanoid.Health > 0)) and true or false
+end
+
+local vu114 = false
+local vu115 = 16
+local vu116 = nil
+
+local function vu120()
+    if vu116 then
+        vu116:Disconnect()
+    end
+
+    local v117 = vu44.Character
+
+    if v117 then
+        v117 = vu44.Character:FindFirstChild('HumanoidRootPart')
+    end
+    if v117 then
+        local vu118 = Instance.new('BodyVelocity')
+
+        vu118.Velocity = Vector3.new(0, 0, 0)
+        vu118.MaxForce = Vector3.new(100000, 100000, 100000)
+        vu118.Parent = v117
+        vu116 = game:GetService('RunService').RenderStepped:Connect(function()
+            local v119 = Vector3.zero
+
+            if vu60:IsKeyDown(Enum.KeyCode.W) then
+                v119 = v119 + vu33.CFrame.LookVector
+            end
+            if vu60:IsKeyDown(Enum.KeyCode.S) then
+                v119 = v119 - vu33.CFrame.LookVector
+            end
+            if vu60:IsKeyDown(Enum.KeyCode.A) then
+                v119 = v119 - vu33.CFrame.RightVector
+            end
+            if vu60:IsKeyDown(Enum.KeyCode.D) then
+                v119 = v119 + vu33.CFrame.RightVector
+            end
+            if vu60:IsKeyDown(Enum.KeyCode.Space) then
+                v119 = v119 + vu33.CFrame.UpVector
+            end
+            if vu60:IsKeyDown(Enum.KeyCode.LeftControl) then
+                v119 = v119 - vu33.CFrame.UpVector
+            end
+
+            vu118.Velocity = v119 * vu115
+
+            if v119.Magnitude == 0 then
+                vu118.Velocity = Vector3.new(0, 0, 0)
+            end
+        end)
+    end
+end
+local function vu122()
+    if vu116 then
+        vu116:Disconnect()
+    end
+
+    local v121 = vu31.Character
+
+    if v121 then
+        v121 = vu31.Character:FindFirstChild('HumanoidRootPart')
+    end
+    if v121 and v121:FindFirstChildOfClass('BodyVelocity') then
+        v121:FindFirstChildOfClass('BodyVelocity'):Destroy()
+    end
+end
+
+vu44.CharacterAdded:Connect(function(p123)
+    if p123:WaitForChild('HumanoidRootPart', 5) and vu114 then
+        task.wait(0.2)
+        vu120()
+    end
+end)
+
+local vu124 = game.Players.LocalPlayer
+local vu125 = vu124:GetMouse()
+local v126 = game:GetService('UserInputService')
+local vu127 = {
+    enabled = false,
+    aimKey = Enum.UserInputType.MouseButton2,
+    aimMode = 'Hold',
+    teamCheck = true,
+    wallCheck = true,
+    fov = 150,
+    showFov = false,
+    fovColor = Color3.fromRGB(19, 0, 255),
+    fovTransparency = 0.7,
+    fovThickness = 1,
+    smoothness = 0.5,
+    hitpart = 'Head',
+    hitparts = {
+        'Head',
+        'Torso',
+        'Left Arm',
+        'Right Arm',
+        'Left Leg',
+        'Right Leg',
+    },
+}
+local vu128 = false
+local vu129 = Vector2.new(vu32.CurrentCamera.ViewportSize.X / 2, vu32.CurrentCamera.ViewportSize.Y / 2)
+local vu130
+
+if Drawing then
+    vu130 = Drawing.new('Circle')
+    vu130.Visible = vu127.showFov
+    vu130.Color = vu127.fovColor
+    vu130.Transparency = vu127.fovTransparency
+    vu130.Thickness = vu127.fovThickness
+    vu130.NumSides = 100
+    vu130.Filled = false
+    vu130.Position = vu129
+    vu130.Radius = vu127.fov
+else
+    vu130 = nil
+end
+
+local function vu131()
+    if vu130 then
+        vu130.Visible = vu127.showFov
+        vu130.Color = vu127.fovColor
+        vu130.Transparency = vu127.fovTransparency
+        vu130.Thickness = vu127.fovThickness
+        vu130.Radius = vu127.fov
+        vu130.Position = vu129
+    end
+end
+
+vu32.CurrentCamera:GetPropertyChangedSignal('ViewportSize'):Connect(function()
+    vu129 = Vector2.new(vu32.CurrentCamera.ViewportSize.X / 2, vu32.CurrentCamera.ViewportSize.Y / 2)
+
+    if vu130 then
+        vu130.Position = vu129
+    end
+end)
+
+local function vu132()
+    if vu127.aimMode ~= 'Hold' then
+        if vu127.aimMode ~= 'ClickOnce' then
+            return false
+        else
+            return vu128
+        end
+    else
+        return vu128
+    end
+end
+local function vu134(p133)
+    return p133.Team ~= vu124.Team
+end
+local function vu140(p135, p136, p137)
+    local v138 = RaycastParams.new()
+
+    v138.FilterType = Enum.RaycastFilterType.Blacklist
+    v138.FilterDescendantsInstances = {
+        vu124.Character,
+        vu32.CurrentCamera,
+    }
+
+    local v139 = vu32:Raycast(p135, (p136 - p135).Unit * (p136 - p135).Magnitude, v138)
+
+    return not v139 and true or v139.Instance:IsDescendantOf(p137)
+end
+local function vu146(p141, p142, p143)
+    local v144 = (p142 - p141.Position).Unit
+    local v145 = (p141.Position + p141.LookVector - p141.Position).Unit:Lerp(v144, 1 - p143)
+
+    return CFrame.new(p141.Position, p141.Position + v145)
+end
+local function vu148(p147)
+    if p147 then
+        return p147:FindFirstChild(vu127.hitpart) or (p147:FindFirstChild('Head') or p147:FindFirstChild('HumanoidRootPart'))
+    else
+        return nil
+    end
+end
+local function vu151(p149, p150)
+    if not p150 and vu127.enabled then
+        if p149.UserInputType ~= Enum.UserInputType.Keyboard then
+            if p149.UserInputType == vu127.aimKey then
+                if vu127.aimMode ~= 'Hold' then
+                    if vu127.aimMode == 'ClickOnce' and p149.UserInputState == Enum.UserInputState.Begin then
+                        vu128 = not vu128
+                    end
+                else
+                    vu128 = p149.UserInputState == Enum.UserInputState.Begin
+                end
+            end
+        elseif p149.KeyCode == vu127.aimKey then
+            if vu127.aimMode ~= 'Hold' then
+                if vu127.aimMode == 'ClickOnce' and p149.UserInputState == Enum.UserInputState.Begin then
+                    vu128 = not vu128
+                end
+            else
+                vu128 = p149.UserInputState == Enum.UserInputState.Begin
+            end
+        end
+    end
+end
+
+v126.InputBegan:Connect(function(p152, p153)
+    vu151(p152, p153)
+end)
+v126.InputEnded:Connect(function(p154, p155)
+    vu151(p154, p155)
+end)
+v34.RenderStepped:Connect(function()
+    if vu130 then
+        vu131()
+    end
+    if vu127.enabled and vu132() then
+        local v156 = math.huge
+        local v157, v158, v159 = pairs(game.Players:GetPlayers())
+        local v160 = nil
+
+        while true do
+            local v161
+
+            v159, v161 = v157(v158, v159)
+
+            if v159 == nil then
+                break
+            end
+            if v161 ~= vu124 and v161.Character then
+                local v162 = v161.Character:FindFirstChildOfClass('Humanoid')
+
+                if v162 and (v162.Health > 0 and (not vu127.teamCheck or vu134(v161))) then
+                    local v163 = vu148(v161.Character)
+
+                    if v163 and (not vu127.wallCheck or vu140(vu29.CFrame.Position, v163.Position, v161.Character)) then
+                        local v164, v165 = vu29:WorldToViewportPoint(v163.Position)
+
+                        if v165 then
+                            local v166 = (Vector2.new(v164.X, v164.Y) - vu129).Magnitude
+
+                            if v166 <= vu127.fov then
+                                if v166 < v156 then
+                                    v160 = v163
+                                    v156 = v166
+                                end
+                            end
+                        end
+                    end
+                end
+            end
+        end
+
+        if v160 then
+            if vu127.smoothness <= 0 then
+                vu29.CFrame = CFrame.new(vu29.CFrame.Position, v160.Position)
+            else
+                vu29.CFrame = vu146(vu29.CFrame, v160.Position, vu127.smoothness)
+            end
+        end
+    end
+end)
+
+local vu167 = {
+    Enabled = false,
+    ClassName = 'Universal Silent Aim - Averiias, Stefanuk12, xaxa',
+    ToggleKey = 'RightAlt',
+    Wallbang = false,
+    TeamCheck = true,
+    VisibleCheck = true,
+    TargetPart = 'Head',
+    SilentAimMethod = 'FindPartOnRayWithIgnoreList',
+    FOVRadius = 130,
+    FOVVisible = false,
+    ShowSilentAimTarget = false,
+    MouseHitPrediction = false,
+    MouseHitPredictionAmount = 0.165,
+    HitChance = 100,
+}
+local vu168 = {
+    'Head',
+    'HumanoidRootPart',
+}
+local vu169 = Drawing.new('Circle')
+
+vu169.Thickness = 1
+vu169.NumSides = 100
+vu169.Radius = 130
+vu169.Filled = false
+vu169.Visible = false
+vu169.ZIndex = 9
+vu169.Transparency = 1
+vu169.Color = vu38(0, 0, 0)
+
+local vu170 = Drawing.new('Circle')
+
+vu170.Thickness = 1
+vu170.NumSides = 100
+vu170.Radius = 130
+vu170.Filled = false
+vu170.Visible = false
+vu170.ZIndex = 10
+vu170.Transparency = 1
+vu170.Color = vu38(19, 0, 255)
+
+local vu171 = Drawing.new('Circle')
+
+vu171.Thickness = 1
+vu171.NumSides = 100
+vu171.Radius = 130
+vu171.Filled = false
+vu171.Visible = false
+vu171.ZIndex = 9
+vu171.Transparency = 1
+vu171.Color = vu38(0, 0, 0)
+vu169.Position = vu129
+vu170.Position = vu129
+vu171.Position = vu129
+
+local vu172 = {
+    FindPartOnRayWithIgnoreList = {
+        ArgCountRequired = 3,
+        Args = {
+            'Instance',
+            'Ray',
+            'table',
+            'boolean',
+            'boolean',
+        },
+    },
+}
+
+function CalculateChance(p173)
+    local v174 = math.floor(p173)
+
+    return math.floor(Random.new().NextNumber(Random.new(), 0, 1) * 100) / 100 <= v174 / 100
+end
+
+local function vu178(p175)
+    local v176, v177 = vu33:WorldToScreenPoint(p175)
+
+    return vu39(v176.X, v176.Y), v177
+end
+local function vu185(p179, p180)
+    local v181 = 0
+
+    if # p179 < p180.ArgCountRequired then
+        return false
+    end
+
+    local v182 = next
+    local v183 = nil
+
+    while true do
+        local v184
+
+        v183, v184 = v182(p179, v183)
+
+        if v183 == nil then
+            break
+        end
+        if typeof(v184) == p180.Args[v183] then
+            v181 = v181 + 1
+        end
+    end
+
+    return p180.ArgCountRequired <= v181
+end
+local function vu188(p186, p187)
+    return (p187 - p186).Unit * 1000
+end
+local function vu189()
+    return vu36:GetMouseLocation()
+end
+local function vu196(p190)
+    local v191 = p190.Character
+    local v192 = vu31.Character
+
+    if v191 or v192 then
+        local v193 = game.FindFirstChild(v191, vu167.TargetPart) or game.FindFirstChild(v191, 'HumanoidRootPart')
+
+        if v193 then
+            local v194 = # vu33:GetPartsObscuringTarget({
+                v193.Position,
+                v192,
+                v191,
+            }, {
+                v192,
+                v191
+            })
+            local v195 = v194 == 0 and true
+
+            if not v195 then
+                local _ = 0 < v194
+
+                v195 = false
+            end
+
+            return v195
+        end
+    end
+end
+local function vu209()
+    if vu167.TargetPart then
+        local v197 = next
+        local v198, v199 = vu30:GetPlayers()
+        local v200 = nil
+        local v201 = nil
+
+        while true do
+            local v202
+
+            v199, v202 = v197(v198, v199)
+
+            if v199 == nil then
+                break
+            end
+            if v202 ~= vu31 and (not vu167.TeamCheck or v202.Team ~= vu31.Team) then
+                local v203 = v202.Character
+
+                if v203 and (not vu167.VisibleCheck or vu196(v202)) then
+                    local v204 = game.FindFirstChild(v203, 'HumanoidRootPart')
+                    local v205 = game.FindFirstChild(v203, 'Humanoid')
+
+                    if v204 and (v205 and (not v205 or v205.Health > 0)) then
+                        local v206, v207 = vu178(v204.Position)
+
+                        if v207 then
+                            local v208 = (vu189() - v206).Magnitude
+
+                            if v208 <= (v200 or (vu167.FOVRadius or 2000)) then
+                                v201 = vu167.TargetPart == 'Random' and v203[vu168[math.random(1, # vu168)] ] or v203[vu167.TargetPart]
+                                v200 = v208
+                            end
+                        end
+                    end
+                end
+            end
+        end
+
+        return v201
+    end
+end
+
+local vu210 = nil
+
+vu210 = hookmetamethod(game, '__namecall', newcclosure(function(...)
+    local v211 = getnamecallmethod()
+    local v212 = {
+        ...
+    }
+    local v213 = v212[1]
+    local v214 = CalculateChance(vu167.HitChance)
+
+    if vu167.Enabled and (v213 == vu32 and (not checkcaller() and (v214 == true and (v211 == 'FindPartOnRayWithIgnoreList' and (vu167.SilentAimMethod == v211 and vu185(v212, vu172.FindPartOnRayWithIgnoreList)))))) then
+        local v215 = v212[2]
+        local v216 = vu209()
+
+        if v216 then
+            local v217 = v215.Origin
+            local v218 = vu188(v217, v216.Position)
+
+            v212[2] = Ray.new(v217, v218)
+
+            return vu210(unpack(v212))
+        end
+    end
+
+    return vu210(...)
+end))
+
+local vu219 = {
+    Enabled = false,
+    color1 = vu38(255, 0, 0),
+    color2 = vu38(0, 0, 255),
+    texture = 446111271,
+    lifetime = 2,
+    impactcolor = vu38(0, 0, 255),
+    impacts = false,
+    ImpactLifeTime = 3,
+}
+local vu220 = Instance.new('Part', vu32)
+
+vu220.Name = 'BeamPart'
+vu220.Transparency = 1
+
+function createBeam(p221, p222)
+    local v223 = vu37({
+        ColorSequenceKeypoint.new(0, vu219.color1),
+        ColorSequenceKeypoint.new(1, vu219.color2),
+    })
+    local vu224 = Instance.new('Part', vu220)
+
+    vu224.Size = vu40(1, 1, 1)
+    vu224.Transparency = 1
+    vu224.CanCollide = false
+    vu224.CFrame = CFrame.new(p221)
+    vu224.Anchored = true
+
+    local v225 = Instance.new('Attachment', vu224)
+    local vu226 = Instance.new('Part', vu220)
+
+    vu226.Size = vu40(1, 1, 1)
+    vu226.Transparency = 1
+    vu226.CanCollide = false
+    vu226.CFrame = CFrame.new(p222)
+    vu226.Anchored = true
+    vu226.Color = vu38(255, 255, 255)
+
+    local v227 = Instance.new('Attachment', vu226)
+    local vu228 = Instance.new('Beam', vu224)
+
+    vu228.FaceCamera = true
+    vu228.Color = v223
+    vu228.Attachment0 = v225
+    vu228.Attachment1 = v227
+    vu228.LightEmission = 6
+    vu228.LightInfluence = 1
+    vu228.Width0 = 1
+    vu228.Width1 = 0.6
+    vu228.Texture = 'rbxassetid://' .. vu219.texture
+    vu228.LightEmission = 1
+    vu228.LightInfluence = 1
+    vu228.TextureMode = Enum.TextureMode.Wrap
+    vu228.TextureLength = 3
+    vu228.TextureSpeed = 3
+
+    delay(vu219.lifetime, function()
+        for v229 = 0.5, 1, 0.02 do
+            wait()
+
+            vu228.Transparency = NumberSequence.new(v229)
+        end
+
+        vu224:Destroy()
+        vu226:Destroy()
+    end)
+end
+function CreateBulletImpact(p230)
+    local v231 = Instance.new('Part')
+
+    v231.Anchored = true
+    v231.CanCollide = false
+    v231.Material = 'ForceField'
+    v231.Color = vu219.impactcolor
+    v231.Size = vu40(0.25, 0.25, 0.25)
+    v231.Position = p230
+    v231.Name = 'BulletImpacts'
+    v231.Parent = vu33
+
+    wait(vu219.ImpactLifeTime)
+    v231:Destroy()
+end
+
+local v232 = getrawmetatable(game)
+local _ = v232.__newindex
+local _ = v232.__index
+local vu233 = v232.__namecall
+
+setreadonly(v232, false)
+
+v232.__namecall = newcclosure(function(p234, ...)
+    if not checkcaller() and (getnamecallmethod() == 'FireServer' and p234.Name == 'HitPart') then
+        spawn(function()
+            if vu219.Enabled and vu31.Character and (vu33:FindFirstChild('Arms') and vu33.Arms:FindFirstChild('Flash')) then
+                wait()
+                createBeam(vu33.Arms:FindFirstChild('Flash').Position, vu125.Hit.p)
+            end
+            if vu219.impacts then
+                CreateBulletImpact(vu125.Hit.p)
+            end
+        end)
+    end
+
+    return vu233(p234, ...)
+end)
+
+local vu235 = false
+local vu236 = Color3.fromRGB(255, 255, 255)
+local vu237 = false
+local vu238 = Color3.fromRGB(255, 0, 0)
+
+vu32.Debris.ChildAdded:Connect(function(p239)
+    if p239:IsA('BasePart') and (game.ReplicatedStorage.Weapons:FindFirstChild(p239.Name) and vu235 == true) then
+        wait()
+
+        local v240 = Instance.new('BillboardGui')
+
+        v240.Parent = p239
+        v240.Adornee = p239
+        v240.Active = true
+        v240.AlwaysOnTop = true
+        v240.LightInfluence = 1
+        v240.Size = UDim2.new(0, 50, 0, 50)
+
+        local v241 = Instance.new('TextLabel')
+
+        v241.Parent = v240
+        v241.ZIndex = 2
+        v241.BackgroundTransparency = 1
+        v241.Size = UDim2.new(1, 0, 1, 0)
+        v241.Font = Enum.Font.GothamBold
+        v241.TextColor3 = vu236
+        v241.TextStrokeTransparency = 0
+        v241.TextSize = 14
+        v241.TextYAlignment = Enum.TextYAlignment.Top
+        v241.Text = '[' .. tostring(p239.Name) .. ']'
+    end
+end)
+vu32.ChildAdded:Connect(function(p242)
+    if p242.Name == 'C4' and (p242:IsA('Model') and vu237 == true) then
+        local vu243 = 40
+        local v244 = Instance.new('BillboardGui')
+
+        v244.Parent = p242
+        v244.Adornee = p242
+        v244.Active = true
+        v244.AlwaysOnTop = true
+        v244.LightInfluence = 1
+        v244.Size = UDim2.new(0, 50, 0, 50)
+
+        local v245 = Instance.new('TextLabel')
+
+        v245.Parent = v244
+        v245.ZIndex = 2
+        v245.BackgroundTransparency = 1
+        v245.Size = UDim2.new(1, 0, 1, 0)
+        v245.Font = Enum.Font.GothamBold
+        v245.TextStrokeTransparency = 0
+        v245.TextColor3 = vu238
+        v245.TextStrokeColor3 = vu38(0, 0, 0)
+        v245.TextSize = 14
+        v245.TextYAlignment = Enum.TextYAlignment.Top
+        v245.Text = tostring(p242.Name)
+
+        local vu246 = Instance.new('TextLabel')
+
+        vu246.Parent = v244
+        vu246.ZIndex = 2
+        vu246.BackgroundTransparency = 1
+        vu246.Size = UDim2.new(1, 0, 1, 0)
+        vu246.Font = Enum.Font.GothamBold
+        vu246.TextStrokeTransparency = 0
+        vu246.BackgroundTransparency = 1
+        vu246.TextColor3 = vu238
+        vu246.TextStrokeColor3 = vu38(0, 0, 0)
+        vu246.TextSize = 14
+        vu246.TextYAlignment = Enum.TextYAlignment.Bottom
+        vu246.Text = tostring(vu243 .. '/40')
+
+        spawn(function()
+            repeat
+                wait(1)
+
+                vu243 = vu243 - 1
+                vu246.Text = tostring(vu243 .. '/40')
+            until vu243 == 0 or vu32.Status.RoundOver.Value == true
+        end)
+    end
+end)
+
+local vu247 = loadstring(game:HttpGet([[https://raw.githubusercontent.com/krinckled/full/refs/heads/main/othercbesp]]))()
+local vu248 = vu32.CurrentCamera
+local vu249 = {
+    Enabled = false,
+    ToggleKey = Enum.KeyCode.X,
+    Yaw = {
+        Mode = 'Spin',
+        Speed = 20,
+        Smooth = true,
+    },
+    Pitch = {
+        Mode = 'Jitter',
+        CustomValue = 0,
+        JitterRange = {
+            - 45,
+            45,
+        },
+    },
+    YawJitter = {
+        Mode = 'Center',
+        Range = 80,
+        Speed = 0.1,
+        Offset = 0,
+    },
+}
+local vu250 = false
+local vu251 = 0
+local vu252 = {
+    Pitch = 0,
+    Yaw = 0,
+}
+
+local function vu261()
+    local v253 = math.huge
+    local v254 = vu42
+    local v255, v256, v257 = pairs(v254:GetPlayers())
+    local v258 = nil
+
+    while true do
+        local v259
+
+        v257, v259 = v255(v256, v257)
+
+        if v257 == nil then
+            break
+        end
+        if v259 ~= vu44 and v259.Character and (v259.Character:FindFirstChild('HumanoidRootPart') and (v259.Character:FindFirstChild('Humanoid') and v259.Character.Humanoid.Health > 0)) then
+            local v260 = (v259.Character.HumanoidRootPart.Position - vu44.Character.HumanoidRootPart.Position).Magnitude
+
+            if v260 < v253 then
+                v258 = v259
+                v253 = v260
+            end
+        end
+    end
+
+    return v258
+end
+local function vu266(p262)
+    local v263 = p262 - vu44.Character.HumanoidRootPart.Position
+    local v264 = math.atan2(v263.X, v263.Z) * (180 / math.pi)
+    local v265 = math.sqrt(v263.X ^ 2 + v263.Z ^ 2)
+
+    return v264, math.atan2(- v263.Y, v265) * (180 / math.pi)
+end
+local function vu272()
+    local v267 = vu249.Pitch.Mode
+    local v268 = 0
+
+    if v267 == 'Down' then
+        v268 = 89
+    elseif v267 == 'Up' then
+        v268 = - 89
+    elseif v267 == 'Zero' then
+        v268 = 0
+    elseif v267 == 'Jitter' then
+        vu252.Pitch = vu252.Pitch + vu249.YawJitter.Speed
+
+        local v269 = vu249.Pitch.JitterRange[1]
+        local v270 = vu249.Pitch.JitterRange[2]
+        local v271 = math.sin(vu252.Pitch) * ((v270 - v269) / 2)
+
+        v268 = (v270 + v269) / 2 + v271
+    elseif v267 == 'Custom' then
+        v268 = math.clamp(vu249.Pitch.CustomValue, - 89, 89)
+    end
+
+    return v268
+end
+local function vu279()
+    local v273 = vu249.Yaw.Mode
+    local v274 = 0
+
+    if v273 == 'AtTarget' then
+        local v275 = vu261()
+
+        if v275 then
+            local v276
+
+            v274, v276 = vu266(v275.Character.HumanoidRootPart.Position)
+        else
+            v274 = vu251
+        end
+    elseif v273 == 'None' then
+        v274 = vu248.CFrame.Rotation:ToEulerAnglesYXZ() * (180 / math.pi)
+    elseif v273 == 'Backwards' then
+        local v277 = vu261()
+
+        if v277 then
+            local v278, _ = vu266(v277.Character.HumanoidRootPart.Position)
+
+            v274 = v278 + 180
+        else
+            v274 = vu248.CFrame.Rotation:ToEulerAnglesYXZ() * (180 / math.pi) + 180
+        end
+    elseif v273 == 'Spin' then
+        vu251 = vu251 + vu249.Yaw.Speed
+
+        if vu251 >= 360 then
+            vu251 = vu251 - 360
+        end
+
+        v274 = vu251
+    end
+
+    return v274
+end
+local function vu283()
+    local v280 = vu249.YawJitter.Mode
+    local v281 = 0
+
+    if v280 == 'None' then
+        return 0
+    end
+    if v280 == 'Center' then
+        vu252.Yaw = vu252.Yaw + vu249.YawJitter.Speed
+        v281 = math.sin(vu252.Yaw) * vu249.YawJitter.Range
+    elseif v280 == 'Offset' then
+        vu252.Yaw = vu252.Yaw + vu249.YawJitter.Speed
+        v281 = vu249.YawJitter.Offset + math.sin(vu252.Yaw) * vu249.YawJitter.Range
+    elseif v280 == '3Way' then
+        local v282 = math.floor(os.clock() * 5 % 3)
+
+        if v282 == 0 then
+            v281 = - vu249.YawJitter.Range
+        else
+            v281 = v282 == 1 and 0 or vu249.YawJitter.Range
+        end
+    elseif v280 == 'Random' then
+        v281 = math.random(- vu249.YawJitter.Range, vu249.YawJitter.Range)
+    end
+
+    return v281
+end
+local function vu289(p284, p285)
+    if vu44.Character and vu44.Character:FindFirstChild('Humanoid') then
+        local v286 = math.rad(p284)
+        local v287 = math.rad(p285)
+        local v288 = CFrame.fromEulerAnglesYXZ(v287, v286, 0)
+
+        if vu44.Character:FindFirstChild('Head') and vu44.Character.Head:FindFirstChild('Neck') then
+            vu44.Character.Head.Neck.C0 = CFrame.new(0, 1, 0) * v288
+        end
+        if vu44.Character:FindFirstChild('UpperTorso') and vu44.Character.UpperTorso:FindFirstChild('Waist') then
+            vu44.Character.UpperTorso.Waist.C0 = CFrame.new(0, 0.5, 0) * v288
+        elseif vu44.Character:FindFirstChild('Torso') then
+            vu44.Character.Torso.CFrame = vu44.Character.HumanoidRootPart.CFrame * v288
+        end
+    end
+end
+
+local vu290 = false
+local vu291 = 15
+
+local function vu292()
+    if vu290 then
+        if vu113(vu31) then
+            vu31.CameraMinZoomDistance = vu291
+            vu31.CameraMaxZoomDistance = vu291
+
+            if vu32:FindFirstChild('ThirdPerson') then
+                vu32.ThirdPerson.Value = true
+            end
+        end
+    elseif vu113(vu31) then
+        vu31.CameraMinZoomDistance = 0
+        vu31.CameraMaxZoomDistance = 0
+
+        if vu32:FindFirstChild('ThirdPerson') then
+            vu32.ThirdPerson.Value = false
+        end
+    end
+end
+
+v34:BindToRenderStep('ThirdPerson', Enum.RenderPriority.Camera.Value + 1, function(
+)
+    vu292()
+end)
+
+local vu293 = false
+local vu294 = nil
+local vu295 = game:GetService('Lighting')
+
+local function vu297()
+    local v296 = vu295:FindFirstChild('customsky')
+
+    if v296 then
+        v296:Destroy()
+    end
+end
+local function vu301(p298)
+    if vu293 then
+        vu297()
+
+        local v299 = vu41[p298]
+
+        if v299 then
+            local v300 = Instance.new('Sky')
+
+            v300.Name = 'customsky'
+            v300.Parent = vu295
+            v300.SkyboxBk = v299.SkyboxBk
+            v300.SkyboxDn = v299.SkyboxDn
+            v300.SkyboxFt = v299.SkyboxFt
+            v300.SkyboxLf = v299.SkyboxLf
+            v300.SkyboxRt = v299.SkyboxRt
+            v300.SkyboxUp = v299.SkyboxUp
+            vu294 = p298
+        end
+    end
+end
+
+game:GetService('Players').LocalPlayer.CharacterAdded:Connect(function(_)
+    vu301(vu294)
+end)
+
+local vu302 = false
+local vu303 = 70
+local vu304 = false
+local vu305 = vu38(19, 0, 255)
+local vu306 = vu38(255, 0, 0)
+local vu307 = false
+local vu308 = 12
+
+local function vu309()
+    if vu304 then
+        vu295.Ambient = vu305
+        vu295.OutdoorAmbient = vu306
+    else
+        vu295.Ambient = vu38(255, 255, 255)
+        vu295.OutdoorAmbient = vu38(255, 255, 255)
+    end
+    if vu307 then
+        vu295.TimeOfDay = vu308
+    else
+        vu295.TimeOfDay = 12
+    end
+    if vu31.PlayerGui.GUI.Crosshairs.Scope.Visible == false then
+        if vu302 then
+            vu33.FieldOfView = vu303
+        else
+            vu33.FieldOfView = 70
+        end
+    end
+end
+
+v7:AddToggle('Enable', true, nil, function(p310)
+    vu167.Enabled = p310
+end)
+v7:AddToggle('TeamCheck', false, nil, function(p311)
+    vu167.TeamCheck = p311
+end)
+v7:AddToggle('WallCheck', false, nil, function(p312)
+    vu167.VisibleCheck = p312
+end)
+v7:AddToggle('Show FOV Circle', true, nil, function(p313)
+    vu169.Visible = p313
+    vu171.Visible = p313
+    vu170.Visible = p313
+end)
+v7:AddSlider('Fov Circle Radius', 1000, 0, vu167.FOVRadius, function(p314)
+    vu169.Radius = p314 + 1
+    vu170.Radius = p314
+    vu171.Radius = p314 - 1
+    vu167.FOVRadius = p314
+end)
+v7:AddColorPallete('FOV Color', vu38(19, 0, 255), function(p315)
+    vu170.Color = p315
+end)
+v7:AddDropdown('Hitboxes', {
+    'Head',
+    'HumanoidRootPart',
+    'Random',
+}, vu167.TargetPart, function(p316)
+    vu167.TargetPart = p316
+end)
+v7:AddSlider('HitChance', 100, 0, vu167.HitChance, function(p317)
+    vu167.HitChance = p317
+end)
+
+local vu318 = {}
+
+v8:AddToggle('Rapid Fire', true, nil, function(p319)
+    local v320, v321, v322 = pairs(game.ReplicatedStorage.Weapons:GetDescendants())
+
+    while true do
+        local v323
+
+        v322, v323 = v320(v321, v322)
+
+        if v322 == nil then
+            break
+        end
+        if v323.Name == 'FireRate' then
+            if p319 then
+                vu318[v323] = v323.Value
+                v323.Value = 0.1
+            elseif vu318[v323] then
+                v323.Value = vu318[v323]
+            end
+        end
+    end
+end)
+
+local vu324 = {}
+
+v8:AddToggle('Always Auto', true, nil, function(p325)
+    local v326, v327, v328 = pairs(game.ReplicatedStorage.Weapons:GetDescendants())
+
+    while true do
+        local v329
+
+        v328, v329 = v326(v327, v328)
+
+        if v328 == nil then
+            break
+        end
+        if v329.Name == 'Auto' then
+            if p325 then
+                vu324[v329] = v329.Value
+                v329.Value = true
+            elseif vu324[v329] then
+                v329.Value = vu324[v329]
+            end
+        end
+    end
+end)
+
+local vu330 = {}
+
+v8:AddToggle('No Spread', true, nil, function(p331)
+    local v332, v333, v334 = pairs(game.ReplicatedStorage.Weapons:GetDescendants())
+
+    while true do
+        local v335
+
+        v334, v335 = v332(v333, v334)
+
+        if v334 == nil then
+            break
+        end
+        if v335.Name == 'Spread' then
+            if p331 then
+                if not vu330[v335] then
+                    vu330[v335] = {}
+                end
+
+                local v336, v337, v338 = pairs(v335:GetDescendants())
+
+                while true do
+                    local v339
+
+                    v338, v339 = v336(v337, v338)
+
+                    if v338 == nil then
+                        break
+                    end
+                    if v339.Name ~= 'Recoil' and (v339:IsA('NumberValue') or typeof(v339.Value) == 'number') then
+                        vu330[v335][v339] = v339.Value
+                        v339.Value = 0
+                    end
+                end
+            elseif vu330[v335] then
+                local v340, v341, v342 = pairs(vu330[v335])
+
+                while true do
+                    local v343
+
+                    v342, v343 = v340(v341, v342)
+
+                    if v342 == nil then
+                        break
+                    end
+                    if v342 and v342:IsA('Instance') then
+                        v342.Value = v343
+                    end
+                end
+            end
+        end
+    end
+end)
+
+local vu344 = {}
+
+v8:AddToggle('No Recoil', true, nil, function(p345)
+    local v346, v347, v348 = pairs(game.ReplicatedStorage.Weapons:GetDescendants())
+
+    while true do
+        local v349
+
+        v348, v349 = v346(v347, v348)
+
+        if v348 == nil then
+            break
+        end
+        if v349.Name == 'Recoil' then
+            if p345 then
+                if not vu344[v349] then
+                    vu344[v349] = {}
+                end
+
+                local v350, v351, v352 = pairs(v349:GetDescendants())
+
+                while true do
+                    local v353
+
+                    v352, v353 = v350(v351, v352)
+
+                    if v352 == nil then
+                        break
+                    end
+                    if v353:IsA('NumberValue') or typeof(v353.Value) == 'number' then
+                        vu344[v349][v353] = v353.Value
+                        v353.Value = 0
+                    end
+                end
+            elseif vu344[v349] then
+                local v354, v355, v356 = pairs(vu344[v349])
+
+                while true do
+                    local v357
+
+                    v356, v357 = v354(v355, v356)
+
+                    if v356 == nil then
+                        break
+                    end
+                    if v356 and v356:IsA('Instance') then
+                        v356.Value = v357
+                    end
+                end
+            end
+        end
+        if v349.Name == 'Spread' then
+            local v358, v359, v360 = pairs(v349:GetDescendants())
+
+            while true do
+                local v361
+
+                v360, v361 = v358(v359, v360)
+
+                if v360 == nil then
+                    break
+                end
+                if v361.Name == 'Recoil' and (v361:IsA('NumberValue') or typeof(v361.Value) == 'number') then
+                    local v362 = v349.Name .. '_' .. v361.Name
+
+                    if p345 then
+                        vu344[v362] = v361.Value
+                        v361.Value = 0
+                    elseif vu344[v362] then
+                        v361.Value = vu344[v362]
+                    end
+                end
+            end
+        end
+    end
+end)
+
+local vu363 = {}
+
+v8:AddToggle('Infinite Ammo', true, nil, function(p364)
+    local v365, v366, v367 = pairs(game.ReplicatedStorage.Weapons:GetDescendants())
+
+    while true do
+        local v368
+
+        v367, v368 = v365(v366, v367)
+
+        if v367 == nil then
+            break
+        end
+        if v368.Name == 'Ammo' or v368.Name == 'StoredAmmo' then
+            if p364 then
+                vu363[v368] = v368.Value
+                v368.Value = 99999
+            elseif vu363[v368] then
+                v368.Value = vu363[v368]
+            end
+        end
+    end
+end)
+
+local vu369 = {}
+
+v8:AddToggle('Higher Penetration', true, nil, function(p370)
+    local v371, v372, v373 = pairs(game.ReplicatedStorage.Weapons:GetDescendants())
+
+    while true do
+        local v374
+
+        v373, v374 = v371(v372, v373)
+
+        if v373 == nil then
+            break
+        end
+        if v374.Name == 'Penetration' then
+            if p370 then
+                vu369[v374] = v374.Value
+                v374.Value = 6000000
+            elseif vu369[v374] then
+                v374.Value = vu369[v374]
+            end
+        end
+    end
+end)
+v9:AddToggle('Enable Spinbot', true, nil, function(p375)
+    vu249.Enabled = p375
+    vu250 = p375
+end)
+v9:AddDropdown('Yaw Mode', {
+    'AtTarget',
+    'None',
+    'Backwards',
+    'Spin',
+}, vu249.Yaw.Mode, function(p376)
+    vu249.Yaw.Mode = p376
+end)
+v9:AddSlider('Spin Speed', 50, 1, vu249.Yaw.Speed, function(p377)
+    vu249.Yaw.Speed = p377
+end)
+v9:AddDropdown('Pitch Mode', {
+    'Down',
+    'Up',
+    'Zero',
+    'Jitter',
+    'Custom',
+}, vu249.Pitch.Mode, function(p378)
+    vu249.Pitch.Mode = p378
+end)
+v9:AddSlider('Custom Pitch', 89, - 89, vu249.Pitch.CustomValue, function(p379)
+    vu249.Pitch.CustomValue = p379
+end)
+v9:AddSlider('Jitter Min', 45, - 89, vu249.Pitch.JitterRange[1], function(p380)
+    vu249.Pitch.JitterRange[1] = p380
+end)
+v9:AddSlider('Jitter Max', 89, - 45, vu249.Pitch.JitterRange[2], function(p381)
+    vu249.Pitch.JitterRange[2] = p381
+end)
+v9:AddDropdown('Jitter Mode', {
+    'None',
+    'Center',
+    'Offset',
+    '3Way',
+    'Random',
+}, vu249.YawJitter.Mode, function(p382)
+    vu249.YawJitter.Mode = p382
+end)
+v9:AddSlider('Jitter Range', 180, 0, vu249.YawJitter.Range, function(p383)
+    vu249.YawJitter.Range = p383
+end)
+v9:AddSlider('Jitter Speed', 1, 0.01, vu249.YawJitter.Speed, function(p384)
+    vu249.YawJitter.Speed = p384
+end)
+v9:AddSlider('Jitter Offset', 180, - 180, vu249.YawJitter.Offset, function(p385)
+    vu249.YawJitter.Offset = p385
+end)
+vu43.RenderStepped:Connect(function()
+    if vu249.Enabled and (vu250 and vu44.Character) then
+        local v386 = vu279()
+        local v387 = vu272()
+
+        vu289(v386 + vu283(), v387)
+    end
+end)
+v10:AddToggle('Enable Aimbot', true, nil, function(p388)
+    vu127.enabled = p388
+end)
+v10:AddSlider('Smoothness', 1, 0, vu127.smoothness, function(p389)
+    vu127.smoothness = p389
+end)
+v10:AddToggle('Wall Check', true, nil, function(p390)
+    vu127.wallCheck = p390
+end)
+v10:AddToggle('Team Check', false, nil, function(p391)
+    vu127.teamCheck = p391
+end)
+v10:AddDropdown('Aim Mode', {
+    'Hold',
+    'ClickOnce',
+}, vu127.aimMode, function(p392)
+    vu127.aimMode = p392
+end)
+v10:AddDropdown('Hitpart', vu127.hitparts, vu127.hitpart, function(p393)
+    vu127.hitpart = p393
+end)
+v11:AddToggle('Show FOV', true, nil, function(p394)
+    vu127.showFov = p394
+end)
+v11:AddColorPallete('FOV Color', vu38(19, 0, 255), function(p395)
+    vu127.fovColor = p395
+end)
+v11:AddSlider('FOV Radius', 1000, 10, vu127.fov, function(p396)
+    vu127.fov = p396
+end)
+v11:AddSlider('FOV Transparency', 1, 0, vu127.fovTransparency, function(p397)
+    vu127.fovTransparency = p397
+end)
+v11:AddSlider('FOV Thickness', 10, 0, vu127.fovThickness, function(p398)
+    vu127.fovThickness = p398
+end)
+v12:AddKeyBind('Aim Key', vu127.aimKey, function(p399)
+    local vu400 = tostring(p399):gsub('Enum.KeyCode.', ''):gsub('Enum.UserInputType.MouseButton', 'MB')
+
+    if vu400 == 'MB1' then
+        vu127.aimKey = Enum.UserInputType.MouseButton1
+    elseif vu400 == 'MB2' then
+        vu127.aimKey = Enum.UserInputType.MouseButton2
+    elseif vu400 == 'MB3' then
+        vu127.aimKey = Enum.UserInputType.MouseButton3
+    else
+        local v401, v402 = pcall(function()
+            if vu400:match('^MB') then
+                return nil
+            else
+                return Enum.KeyCode[vu400]
+            end
+        end)
+
+        if v401 and v402 then
+            vu127.aimKey = v402
+        else
+            vu127.aimKey = Enum.UserInputType.MouseButton2
+        end
+    end
+end)
+v13:AddToggle('Enable ESP', true, nil, function(p403)
+    vu247.settings.enabled = p403
+end)
+v13:AddToggle('Team Check', false, nil, function(p404)
+    vu247.settings.teamCheck = p404
+end)
+v13:AddToggle('Use Team Color', true, nil, function(p405)
+    vu247.settings.teamColor = p405
+end)
+v13:AddSlider('Render Distance', 1000, 50, 250, function(p406)
+    vu247.settings.maxDistance = p406
+end)
+v14:AddToggle('BoxesEnabled', true, nil, function(p407)
+    vu247.settings.boxes.enabled = p407
+end)
+v14:AddColorPallete('BoxColor', vu247.settings.boxes.color, function(p408)
+    vu247.settings.boxes.color = p408
+end)
+v14:AddToggle('BoxOutline', true, nil, function(p409)
+    vu247.settings.boxes.outline.enabled = p409
+end)
+v14:AddToggle('BoxFilled', true, nil, function(p410)
+    vu247.settings.boxes.filled.enabled = p410
+end)
+v14:AddColorPallete('BoxFilledColor', vu247.settings.boxes.filled.color, function(
+    p411
+)
+    vu247.settings.boxes.filled.color = p411
+end)
+v14:AddSlider('BoxTransparency', 100, 0, vu247.settings.boxes.filled.transparency * 100, function(
+    p412
+)
+    vu247.settings.boxes.filled.transparency = p412 / 100
+end)
+v15:AddToggle('NameEnabled', true, nil, function(p413)
+    vu247.settings.names.enabled = p413
+end)
+v15:AddColorPallete('NameColor', vu247.settings.names.color, function(p414)
+    vu247.settings.names.color = p414
+end)
+v15:AddToggle('NameOutline', true, nil, function(p415)
+    vu247.settings.names.outline.enabled = p415
+end)
+v16:AddToggle('HealthEnabled', true, nil, function(p416)
+    vu247.settings.health.enabled = p416
+end)
+v16:AddToggle('Health Outline', true, nil, function(p417)
+    vu247.settings.health.outline.enabled = p417
+end)
+v16:AddColorPallete('HealthColor', vu247.settings.health.color, function(p418)
+    vu247.settings.health.color = p418
+end)
+v16:AddColorPallete('HealthLowColor', vu247.settings.health.colorLow, function(
+    p419
+)
+    vu247.settings.health.colorLow = p419
+end)
+v16:AddToggle('HealthText', true, nil, function(p420)
+    vu247.settings.health.text.enabled = p420
+end)
+v16:AddToggle('HealthTextOutline', true, nil, function(p421)
+    vu247.settings.health.text.outline.enabled = p421
+end)
+v17:AddToggle('DistanceEnabled', true, nil, function(p422)
+    vu247.settings.distance.enabled = p422
+end)
+v17:AddColorPallete('DistanceColor', vu247.settings.distance.color, function(
+    p423
+)
+    vu247.settings.distance.color = p423
+end)
+v17:AddToggle('DistanceOutline', true, nil, function(p424)
+    vu247.settings.distance.outline.enabled = p424
+end)
+v18:AddToggle('WeaponsEnabled', true, nil, function(p425)
+    vu247.settings.weapon.enabled = p425
+end)
+v18:AddColorPallete('WeaponsColor', vu247.settings.distance.color, function(
+    p426
+)
+    vu247.settings.weapon.color = p426
+end)
+v18:AddToggle('WeaponsOutline', true, nil, function(p427)
+    vu247.settings.weapon.outline.enabled = p427
+end)
+v19:AddToggle('Dropped Weaponos', true, nil, function(p428)
+    vu235 = p428
+end)
+v19:AddColorPallete('Dropped Weaponos Color', vu236, function(p429)
+    vu236 = p429
+end)
+v19:AddToggle('Bomb', true, nil, function(p430)
+    vu237 = p430
+end)
+v19:AddColorPallete('Dropped Bomb Color', vu238, function(p431)
+    vu238 = p431
+end)
+v21:AddToggle('Third Person', true, nil, function(p432)
+    vu290 = p432
+
+    vu292()
+end)
+v21:AddKeyBind('Thirdperson Keybind', Enum.KeyCode.X, function()
+    vu290 = not vu290
+
+    vu292()
+end)
+v21:AddSlider('Thirdperson Distance', 50, 1, 15, function(p433)
+    vu291 = p433
+
+    vu292()
+end)
+v21:AddToggle('Override FOV', true, nil, function(p434)
+    vu302 = p434
+end)
+v21:AddSlider('FOV', 120, 1, vu303, function(p435)
+    vu303 = p435
+end)
+
+local vu436 = false
+
+v20:AddToggle('Remove Smoke', true, nil, function(p437)
+    vu436 = p437
+end)
+vu32.Ray_Ignore.Smokes.ChildAdded:Connect(function(p438)
+    if p438.Name == 'Smoke' and vu436 then
+        wait()
+        p438:Remove()
+    end
+end)
+v20:AddToggle('Remove Flasbang', true, nil, function(p439)
+    if p439 then
+        vu44.PlayerGui.Blnd.Enabled = false
+    else
+        vu44.PlayerGui.Blnd.Enabled = true
+    end
+end)
+v20:AddToggle('Remove Scope', true, nil, function(p440)
+    if p440 then
+        vu44.PlayerGui.GUI.Crosshairs.Scope.ImageTransparency = 1
+        vu44.PlayerGui.GUI.Crosshairs.Scope.Scope.ImageTransparency = 1
+        vu44.PlayerGui.GUI.Crosshairs.Scope.Scope.Size = UDim2.new(2, 0, 2, 0)
+        vu44.PlayerGui.GUI.Crosshairs.Scope.Scope.Position = UDim2.new(- 0.5, 0, - 0.5, 0)
+        vu44.PlayerGui.GUI.Crosshairs.Scope.Scope.Blur.ImageTransparency = 1
+        vu44.PlayerGui.GUI.Crosshairs.Scope.Scope.Blur.Blur.ImageTransparency = 1
+        vu44.PlayerGui.GUI.Crosshairs.Frame1.Transparency = 1
+        vu44.PlayerGui.GUI.Crosshairs.Frame2.Transparency = 1
+        vu44.PlayerGui.GUI.Crosshairs.Frame3.Transparency = 1
+        vu44.PlayerGui.GUI.Crosshairs.Frame4.Transparency = 1
+    else
+        vu44.PlayerGui.GUI.Crosshairs.Scope.ImageTransparency = 0
+        vu44.PlayerGui.GUI.Crosshairs.Scope.Scope.ImageTransparency = 0
+        vu44.PlayerGui.GUI.Crosshairs.Scope.Scope.Size = UDim2.new(1, 0, 1, 0)
+        vu44.PlayerGui.GUI.Crosshairs.Scope.Scope.Position = UDim2.new(0, 0, 0, 0)
+        vu44.PlayerGui.GUI.Crosshairs.Scope.Scope.Blur.ImageTransparency = 0
+        vu44.PlayerGui.GUI.Crosshairs.Scope.Scope.Blur.Blur.ImageTransparency = 0
+        vu44.PlayerGui.GUI.Crosshairs.Frame1.Transparency = 0
+        vu44.PlayerGui.GUI.Crosshairs.Frame2.Transparency = 0
+        vu44.PlayerGui.GUI.Crosshairs.Frame3.Transparency = 0
+        vu44.PlayerGui.GUI.Crosshairs.Frame4.Transparency = 0
+    end
+end)
+v20:AddToggle('Bullet Impacts', true, nil, function(p441)
+    vu219.impacts = p441
+end)
+v20:AddSlider('Bullet Impacts Lifetime', 60, 0, vu219.ImpactLifeTime, function(
+    p442
+)
+    vu219.ImpactLifeTime = p442
+end)
+v20:AddColorPallete('Bullet Impacts Color', vu219.impactcolor, function(p443)
+    vu219.impactcolor = p443
+end)
+v20:AddToggle('Bullet Tracers', true, nil, function(p444)
+    vu219.Enabled = p444
+end)
+v20:AddSlider('Bullet Tracers Lifetime', 60, 0, vu219.lifetime, function(p445)
+    vu219.lifetime = p445
+end)
+v20:AddColorPallete('Bullet Tracers Color1', vu219.color1, function(p446)
+    vu219.color1 = p446
+end)
+v20:AddColorPallete('Bullet Tracers Color2', vu219.color2, function(p447)
+    vu219.color2 = p447
+end)
+v20:AddToggle('Override Time', true, nil, function(p448)
+    vu307 = p448
+end)
+v20:AddSlider('Time', 25, 0, vu308, function(p449)
+    vu308 = p449
+end)
+v20:AddToggle('Overwrite Skybox', true, nil, function(p450)
+    vu293 = p450
+
+    if p450 and vu294 then
+        vu301(vu294)
+    else
+        vu297()
+    end
+end)
+v20:AddDropdown('Skyboxes', {
+    'Morning Glow',
+    'Elegant Morning',
+    'Pink Daylight',
+    'Fade Blue',
+    'Setting Sun',
+    'Sunset',
+    'Evening',
+    'Twilight',
+    'Night Sky1',
+    'Night Sky2',
+    'Aesthetic Night',
+    'Purple Nebula',
+    'Neptune',
+    'Redshift',
+    'Chill',
+}, '', function(p451)
+    vu294 = p451
+
+    vu301(p451)
+end)
+v20:AddToggle('Overwrite Ambience', true, nil, function(p452)
+    vu304 = p452
+end)
+v20:AddColorPallete('Ambient', vu305, function(p453)
+    vu305 = p453
+end)
+v20:AddColorPallete('Outdoor', vu306, function(p454)
+    vu306 = p454
+end)
+
+local vu455 = false
+local vu456 = 25
+
+v26:AddToggle('Enable BunnyHop', true, nil, function(p457)
+    vu455 = p457
+end)
+v26:AddSlider('BunnyHop Speed', 150, 1, 25, function(p458)
+    vu456 = p458
+end)
+v26:AddToggle('Enable Fly', true, nil, function(p459)
+    vu114 = p459
+
+    if p459 then
+        vu120()
+    else
+        vu122()
+    end
+end)
+v26:AddSlider('Fly Speed', 100, 1, 16, function(p460)
+    vu115 = p460
+end)
+v26:AddToggle('Remove Killers', true, nil, function(p461)
+    if p461 then
+        task.wait(0.1)
+
+        local v462 = vu32.Map:FindFirstChild('Killers')
+
+        if v462 then
+            v462:Destroy()
+        end
+    end
+end)
+v22:AddLabel([[All of these are custom models! I didnt made any of them, credits to the creators]])
+v22:AddSeparateBar()
+v25:AddDropdown('AK-47 Skins', {
+    'Default',
+    'Dragon',
+    'Pearl 1',
+    'Pearl 2',
+    'Silencer',
+}, 'Default', function(p463)
+    if p463 == 'Default' then
+        game.ReplicatedStorage.Viewmodels.v_AK47:Destroy()
+        wait()
+
+        local v464 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7311297308')[1].Parent = v464
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v465, v466, v467 = pairs(Model:GetChildren())
+
+        while true do
+            local v468
+
+            v467, v468 = v465(v466, v467)
+
+            if v467 == nil then
+                break
+            end
+
+            v468.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+    elseif p463 == 'Dragon' then
+        game.ReplicatedStorage.Viewmodels.v_AK47:Destroy()
+        wait()
+
+        local v469 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7161345483')[1].Parent = v469
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v470, v471, v472 = pairs(Model:GetChildren())
+
+        while true do
+            local v473
+
+            v472, v473 = v470(v471, v472)
+
+            if v472 == nil then
+                break
+            end
+
+            v473.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+
+        game.ReplicatedStorage.Viewmodels.v_AK47drangon.Name = 'v_AK47'
+    elseif p463 == 'Pearl 1' then
+        game.ReplicatedStorage.Viewmodels.v_AK47:Destroy()
+        wait()
+
+        local v474 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7161341595')[1].Parent = v474
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v475, v476, v477 = pairs(Model:GetChildren())
+
+        while true do
+            local v478
+
+            v477, v478 = v475(v476, v477)
+
+            if v477 == nil then
+                break
+            end
+
+            v478.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+
+        game.ReplicatedStorage.Viewmodels.v_AK47pearl1.Name = 'v_AK47'
+    elseif p463 == 'Pearl 2' then
+        game.ReplicatedStorage.Viewmodels.v_AK47:Destroy()
+        wait()
+
+        local v479 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7161342268')[1].Parent = v479
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v480, v481, v482 = pairs(Model:GetChildren())
+
+        while true do
+            local v483
+
+            v482, v483 = v480(v481, v482)
+
+            if v482 == nil then
+                break
+            end
+
+            v483.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+
+        game.ReplicatedStorage.Viewmodels.v_AK47pearl2.Name = 'v_AK47'
+    elseif p463 == 'Silencer' then
+        game.ReplicatedStorage.Viewmodels.v_AK47:Destroy()
+        wait()
+
+        local v484 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7161309074')[1].Parent = v484
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v485, v486, v487 = pairs(Model:GetChildren())
+
+        while true do
+            local v488
+
+            v487, v488 = v485(v486, v487)
+
+            if v487 == nil then
+                break
+            end
+
+            v488.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+
+        game.ReplicatedStorage.Viewmodels.v_AK47silencer.Name = 'v_AK47'
+    end
+end)
+v25:AddDropdown('AWP Skins', {
+    'Default',
+    'CODOL',
+    'Bow',
+    'Freedom',
+    'Freedom White',
+}, 'Default', function(p489)
+    if p489 == 'Default' then
+        game.ReplicatedStorage.Viewmodels.v_AWP:Destroy()
+        wait()
+
+        local v490 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7311298463')[1].Parent = v490
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v491, v492, v493 = pairs(Model:GetChildren())
+
+        while true do
+            local v494
+
+            v493, v494 = v491(v492, v493)
+
+            if v493 == nil then
+                break
+            end
+
+            v494.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+    elseif p489 == 'CODOL' then
+        game.ReplicatedStorage.Viewmodels.v_AWP:Destroy()
+        wait()
+
+        local v495 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7161371614')[1].Parent = v495
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v496, v497, v498 = pairs(Model:GetChildren())
+
+        while true do
+            local v499
+
+            v498, v499 = v496(v497, v498)
+
+            if v498 == nil then
+                break
+            end
+
+            v499.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+
+        game.ReplicatedStorage.Viewmodels.v_codol.Name = 'v_AWP'
+    elseif p489 == 'Bow' then
+        game.ReplicatedStorage.Viewmodels.v_AWP:Destroy()
+        wait()
+
+        local v500 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://8136110855')[1].Parent = v500
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v501, v502, v503 = pairs(Model:GetChildren())
+
+        while true do
+            local v504
+
+            v503, v504 = v501(v502, v503)
+
+            if v503 == nil then
+                break
+            end
+
+            v504.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+
+        game.ReplicatedStorage.Viewmodels.v_AWP.Name = 'v_AWP'
+    elseif p489 == 'Freedom' then
+        game.ReplicatedStorage.Viewmodels.v_AWP:Destroy()
+        wait()
+
+        local v505 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7960112406')[1].Parent = v505
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v506, v507, v508 = pairs(Model:GetChildren())
+
+        while true do
+            local v509
+
+            v508, v509 = v506(v507, v508)
+
+            if v508 == nil then
+                break
+            end
+
+            v509.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+
+        game.ReplicatedStorage.Viewmodels.v_freedomawp.Name = 'v_AWP'
+    elseif p489 == 'Freedom White' then
+        game.ReplicatedStorage.Viewmodels.v_AWP:Destroy()
+        wait()
+
+        local v510 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7161374917')[1].Parent = v510
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v511, v512, v513 = pairs(Model:GetChildren())
+
+        while true do
+            local v514
+
+            v513, v514 = v511(v512, v513)
+
+            if v513 == nil then
+                break
+            end
+
+            v514.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+
+        game.ReplicatedStorage.Viewmodels.v_freedomawp.Name = 'v_AWP'
+    end
+end)
+v25:AddDropdown('Scout Skins', {
+    'Default',
+    'Mosin-Nagant Optical',
+    'Fever',
+    'Newan',
+}, 'Default', function(p515)
+    if p515 == 'Default' then
+        game.ReplicatedStorage.Viewmodels.v_Scout:Destroy()
+        wait()
+
+        local v516 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7311362570')[1].Parent = v516
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v517, v518, v519 = pairs(Model:GetChildren())
+
+        while true do
+            local v520
+
+            v519, v520 = v517(v518, v519)
+
+            if v519 == nil then
+                break
+            end
+
+            v520.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+    elseif p515 == 'Mosin-Nagant Optical' then
+        game.ReplicatedStorage.Viewmodels.v_Scout:Destroy()
+        wait()
+
+        local v521 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://6482207385')[1].Parent = v521
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v522, v523, v524 = pairs(Model:GetChildren())
+
+        while true do
+            local v525
+
+            v524, v525 = v522(v523, v524)
+
+            if v524 == nil then
+                break
+            end
+
+            v525.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+
+        game.ReplicatedStorage.Viewmodels['v_Mosin-Nagant Optical'].Name = 'v_Scout'
+    elseif p515 == 'Fever' then
+        game.ReplicatedStorage.Viewmodels.v_Scout:Destroy()
+        wait()
+
+        local v526 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7161407697')[1].Parent = v526
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v527, v528, v529 = pairs(Model:GetChildren())
+
+        while true do
+            local v530
+
+            v529, v530 = v527(v528, v529)
+
+            if v529 == nil then
+                break
+            end
+
+            v530.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+
+        game.ReplicatedStorage.Viewmodels.v_Scoutfever.Name = 'v_Scout'
+    elseif p515 == 'Newan' then
+        game.ReplicatedStorage.Viewmodels.v_Scout:Destroy()
+        wait()
+
+        local v531 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7161433164')[1].Parent = v531
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v532, v533, v534 = pairs(Model:GetChildren())
+
+        while true do
+            local v535
+
+            v534, v535 = v532(v533, v534)
+
+            if v534 == nil then
+                break
+            end
+
+            v535.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+
+        game.ReplicatedStorage.Viewmodels.v_Scoutnewan.Name = 'v_Scout'
+    end
+end)
+v25:AddDropdown('USP Skins', {
+    'Default',
+    'New',
+}, 'Default', function(p536)
+    if p536 == 'Default' then
+        game.ReplicatedStorage.Viewmodels.v_USP:Destroy()
+        wait()
+
+        local v537 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7311369712')[1].Parent = v537
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v538, v539, v540 = pairs(Model:GetChildren())
+
+        while true do
+            local v541
+
+            v540, v541 = v538(v539, v540)
+
+            if v540 == nil then
+                break
+            end
+
+            v541.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+    elseif p536 == 'New' then
+        game.ReplicatedStorage.Viewmodels.v_USP:Destroy()
+        wait()
+
+        local v542 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7161365495')[1].Parent = v542
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v543, v544, v545 = pairs(Model:GetChildren())
+
+        while true do
+            local v546
+
+            v545, v546 = v543(v544, v545)
+
+            if v545 == nil then
+                break
+            end
+
+            v546.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+
+        game.ReplicatedStorage.Viewmodels.v_USPnew.Name = 'v_USP'
+    end
+end)
+v23:AddDropdown('Knife Skins', {
+    'Default',
+    'Bowie',
+    'Classic',
+    'Diamond Pickaxe',
+    'Netherite Sword',
+    'Fortnite Card',
+    'Kruk',
+    'Cleaver',
+    'Skeleton',
+    'Talon',
+}, 'Default', function(p547)
+    if p547 == 'Default' then
+        game.ReplicatedStorage.Viewmodels['v_CT Knife']:Destroy()
+        wait()
+
+        local v548 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7311308040')[1].Parent = v548
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v549, v550, v551 = pairs(Model:GetChildren())
+
+        while true do
+            local v552
+
+            v551, v552 = v549(v550, v551)
+
+            if v551 == nil then
+                break
+            end
+
+            v552.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+        wait()
+        game.ReplicatedStorage.Viewmodels['v_T Knife']:Destroy()
+        wait()
+
+        local v553 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7311365626')[1].Parent = v553
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v554, v555, v556 = pairs(Model:GetChildren())
+
+        while true do
+            local v557
+
+            v556, v557 = v554(v555, v556)
+
+            if v556 == nil then
+                break
+            end
+
+            v557.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+    elseif p547 == 'Bowie' then
+        game.ReplicatedStorage.Viewmodels['v_CT Knife']:Destroy()
+        game.ReplicatedStorage.Viewmodels['v_T Knife']:Destroy()
+        wait()
+
+        local v558 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7161240289')[1].Parent = v558
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v559, v560, v561 = pairs(Model:GetChildren())
+
+        while true do
+            local v562
+
+            v561, v562 = v559(v560, v561)
+
+            if v561 == nil then
+                break
+            end
+
+            v562.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+        wait()
+
+        local v563 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7161240289')[1].Parent = v563
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v564, v565, v566 = pairs(Model:GetChildren())
+
+        while true do
+            local v567
+
+            v566, v567 = v564(v565, v566)
+
+            if v566 == nil then
+                break
+            end
+
+            v567.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+        wait()
+
+        game.ReplicatedStorage.Viewmodels.v_bowknife.Name = 'v_CT Knife'
+        game.ReplicatedStorage.Viewmodels.v_bowknife.Name = 'v_T Knife'
+    elseif p547 == 'Classic' then
+        game.ReplicatedStorage.Viewmodels['v_CT Knife']:Destroy()
+        game.ReplicatedStorage.Viewmodels['v_T Knife']:Destroy()
+        wait()
+
+        local v568 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7161142540')[1].Parent = v568
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v569, v570, v571 = pairs(Model:GetChildren())
+
+        while true do
+            local v572
+
+            v571, v572 = v569(v570, v571)
+
+            if v571 == nil then
+                break
+            end
+
+            v572.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+        wait()
+
+        local v573 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7161142540')[1].Parent = v573
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v574, v575, v576 = pairs(Model:GetChildren())
+
+        while true do
+            local v577
+
+            v576, v577 = v574(v575, v576)
+
+            if v576 == nil then
+                break
+            end
+
+            v577.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+        wait()
+
+        game.ReplicatedStorage.Viewmodels.v_classicknife.Name = 'v_CT Knife'
+        game.ReplicatedStorage.Viewmodels.v_classicknife.Name = 'v_T Knife'
+    elseif p547 == 'Diamond Pickaxe' then
+        game.ReplicatedStorage.Viewmodels['v_CT Knife']:Destroy()
+        game.ReplicatedStorage.Viewmodels['v_T Knife']:Destroy()
+        wait()
+
+        local v578 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://8202952676')[1].Parent = v578
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v579, v580, v581 = pairs(Model:GetChildren())
+
+        while true do
+            local v582
+
+            v581, v582 = v579(v580, v581)
+
+            if v581 == nil then
+                break
+            end
+
+            v582.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+        wait()
+
+        local v583 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://8202952676')[1].Parent = v583
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v584, v585, v586 = pairs(Model:GetChildren())
+
+        while true do
+            local v587
+
+            v586, v587 = v584(v585, v586)
+
+            if v586 == nil then
+                break
+            end
+
+            v587.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+        wait()
+
+        game.ReplicatedStorage.Viewmodels.v_Pickaxe.Name = 'v_CT Knife'
+        game.ReplicatedStorage.Viewmodels.v_Pickaxe.Name = 'v_T Knife'
+    elseif p547 == 'Netherite Sword' then
+        game.ReplicatedStorage.Viewmodels['v_CT Knife']:Destroy()
+        game.ReplicatedStorage.Viewmodels['v_T Knife']:Destroy()
+        wait()
+
+        local v588 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7917769386')[1].Parent = v588
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v589, v590, v591 = pairs(Model:GetChildren())
+
+        while true do
+            local v592
+
+            v591, v592 = v589(v590, v591)
+
+            if v591 == nil then
+                break
+            end
+
+            v592.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+        wait()
+
+        local v593 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7917769386')[1].Parent = v593
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v594, v595, v596 = pairs(Model:GetChildren())
+
+        while true do
+            local v597
+
+            v596, v597 = v594(v595, v596)
+
+            if v596 == nil then
+                break
+            end
+
+            v597.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+        wait()
+
+        game.ReplicatedStorage.Viewmodels.SwordMC.Name = 'v_CT Knife'
+        game.ReplicatedStorage.Viewmodels.SwordMC.Name = 'v_T Knife'
+        game.ReplicatedStorage.Viewmodels['v_T Knife'].Handle.TextureID = 'rbxassetid://7375049028'
+        game.ReplicatedStorage.Viewmodels['v_CT Knife'].Handle.TextureID = 'rbxassetid://7375049028'
+    elseif p547 == 'Fortnite Card' then
+        game.ReplicatedStorage.Viewmodels['v_CT Knife']:Destroy()
+        game.ReplicatedStorage.Viewmodels['v_T Knife']:Destroy()
+        wait()
+
+        local v598 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://6571605917')[1].Parent = v598
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v599, v600, v601 = pairs(Model:GetChildren())
+
+        while true do
+            local v602
+
+            v601, v602 = v599(v600, v601)
+
+            if v601 == nil then
+                break
+            end
+
+            v602.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+        wait()
+
+        local v603 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://6571605917')[1].Parent = v603
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v604, v605, v606 = pairs(Model:GetChildren())
+
+        while true do
+            local v607
+
+            v606, v607 = v604(v605, v606)
+
+            if v606 == nil then
+                break
+            end
+
+            v607.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+        wait()
+
+        game.ReplicatedStorage.Viewmodels.v_19kard.Name = 'v_CT Knife'
+        game.ReplicatedStorage.Viewmodels.v_19kard.Name = 'v_T Knife'
+    elseif p547 == 'Kruk' then
+        game.ReplicatedStorage.Viewmodels['v_CT Knife']:Destroy()
+        game.ReplicatedStorage.Viewmodels['v_T Knife']:Destroy()
+        wait()
+
+        local v608 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7374148548')[1].Parent = v608
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v609, v610, v611 = pairs(Model:GetChildren())
+
+        while true do
+            local v612
+
+            v611, v612 = v609(v610, v611)
+
+            if v611 == nil then
+                break
+            end
+
+            v612.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+        wait()
+
+        local v613 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7374148548')[1].Parent = v613
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v614, v615, v616 = pairs(Model:GetChildren())
+
+        while true do
+            local v617
+
+            v616, v617 = v614(v615, v616)
+
+            if v616 == nil then
+                break
+            end
+
+            v617.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+        wait()
+
+        game.ReplicatedStorage.Viewmodels.v_kruk.Name = 'v_CT Knife'
+        game.ReplicatedStorage.Viewmodels.v_kruk.Name = 'v_T Knife'
+    elseif p547 == 'Cleaver' then
+        game.ReplicatedStorage.Viewmodels['v_CT Knife']:Destroy()
+        game.ReplicatedStorage.Viewmodels['v_T Knife']:Destroy()
+        wait()
+
+        local v618 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://8135776468')[1].Parent = v618
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v619, v620, v621 = pairs(Model:GetChildren())
+
+        while true do
+            local v622
+
+            v621, v622 = v619(v620, v621)
+
+            if v621 == nil then
+                break
+            end
+
+            v622.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+        wait()
+
+        local v623 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://8135776468')[1].Parent = v623
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v624, v625, v626 = pairs(Model:GetChildren())
+
+        while true do
+            local v627
+
+            v626, v627 = v624(v625, v626)
+
+            if v626 == nil then
+                break
+            end
+
+            v627.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+        wait()
+
+        game.ReplicatedStorage.Viewmodels.v_Cleaver.Name = 'v_CT Knife'
+        game.ReplicatedStorage.Viewmodels.v_Cleaver.Name = 'v_T Knife'
+    elseif p547 == 'Skeleton' then
+        game.ReplicatedStorage.Viewmodels['v_CT Knife']:Destroy()
+        game.ReplicatedStorage.Viewmodels['v_T Knife']:Destroy()
+        wait()
+
+        local v628 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7161149241')[1].Parent = v628
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v629, v630, v631 = pairs(Model:GetChildren())
+
+        while true do
+            local v632
+
+            v631, v632 = v629(v630, v631)
+
+            if v631 == nil then
+                break
+            end
+
+            v632.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+        wait()
+
+        local v633 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7161149241')[1].Parent = v633
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v634, v635, v636 = pairs(Model:GetChildren())
+
+        while true do
+            local v637
+
+            v636, v637 = v634(v635, v636)
+
+            if v636 == nil then
+                break
+            end
+
+            v637.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+        wait()
+
+        game.ReplicatedStorage.Viewmodels.v_skeletonknife.Name = 'v_CT Knife'
+        game.ReplicatedStorage.Viewmodels.v_skeletonknife.Name = 'v_T Knife'
+    elseif p547 == 'Talon' then
+        game.ReplicatedStorage.Viewmodels['v_CT Knife']:Destroy()
+        game.ReplicatedStorage.Viewmodels['v_T Knife']:Destroy()
+        wait()
+
+        local v638 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://6669716399')[1].Parent = v638
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v639, v640, v641 = pairs(Model:GetChildren())
+
+        while true do
+            local v642
+
+            v641, v642 = v639(v640, v641)
+
+            if v641 == nil then
+                break
+            end
+
+            v642.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+        wait()
+
+        local v643 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://6669716399')[1].Parent = v643
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v644, v645, v646 = pairs(Model:GetChildren())
+
+        while true do
+            local v647
+
+            v646, v647 = v644(v645, v646)
+
+            if v646 == nil then
+                break
+            end
+
+            v647.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+        wait()
+
+        game.ReplicatedStorage.Viewmodels.v_Talon.Name = 'v_CT Knife'
+        game.ReplicatedStorage.Viewmodels.v_Talon.Name = 'v_T Knife'
+    end
+end)
+v23:AddDropdown('C4 Skins', {
+    'Default',
+    'Dorito',
+    'Halloween',
+    'Normal',
+}, 'Default', function(p648)
+    if p648 == 'Default' then
+        game.ReplicatedStorage.Viewmodels.v_C4:Destroy()
+        wait()
+
+        local v649 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7311301986')[1].Parent = v649
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v650, v651, v652 = pairs(Model:GetChildren())
+
+        while true do
+            local v653
+
+            v652, v653 = v650(v651, v652)
+
+            if v652 == nil then
+                break
+            end
+
+            v653.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+    elseif p648 == 'Halloween' then
+        game.ReplicatedStorage.Viewmodels.v_C4:Destroy()
+        wait()
+
+        local v654 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7993050071')[1].Parent = v654
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v655, v656, v657 = pairs(Model:GetChildren())
+
+        while true do
+            local v658
+
+            v657, v658 = v655(v656, v657)
+
+            if v657 == nil then
+                break
+            end
+
+            v658.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+
+        game.ReplicatedStorage.Viewmodels.v_C4Halloweenn.Name = 'v_C4'
+    elseif p648 == 'Normal' then
+        game.ReplicatedStorage.Viewmodels.v_C4:Destroy()
+        wait()
+
+        local v659 = Instance.new('Model', game.ReplicatedStorage.Viewmodels)
+
+        game:GetObjects('rbxassetid://7993044804')[1].Parent = v659
+        Model = game.ReplicatedStorage.Viewmodels.Model
+
+        local v660, v661, v662 = pairs(Model:GetChildren())
+
+        while true do
+            local v663
+
+            v662, v663 = v660(v661, v662)
+
+            if v662 == nil then
+                break
+            end
+
+            v663.Parent = Model.Parent
+        end
+
+        Model:Destroy()
+
+        game.ReplicatedStorage.Viewmodels.v_C4Normal.Name = 'v_C4'
+    end
+end)
+v24:AddButton('Unlock all Skins', function()
+    local vu664 = game:GetService('Players').LocalPlayer
+    local v665 = getsenv(game.Players.LocalPlayer.PlayerGui.Client)
+
+    game:GetService('ReplicatedStorage')
+
+    local vu666 = {{'AK47_BloxersClub'},{'AK47_Bloodboom'},{'AK47_Clown'},{'AK47_Code Orange'},{'AK47_Super Weeb'},{'AK47_Ghost'},{'AK47_Gifted'},{'AK47_Glo'},{'DesertEagle_TC'},{'AK47_Hallows'},{'AK47_Halo'},{'AK47_Hypersonic'},{'AK47_Inversion'},{'AK47_Trinity'},{'AK47_Maker'},{'AK47_Mean Green'},{'AK47_Outlaws'},{'AK47_Outrunner'},{'AK47_Patch'},{'AK47_Plated'},{'AK47_Precision'},{'AK47_Quantum'},{'AK47_Quicktime'},{'AK47_Scapter'},{'AK47_Secret Santa'},{'AK47_Shooting Star'},{'AK47_Skin Committee'},{'AK47_Survivor'},{'AK47_Toxic Nitro'},{'AK47_Ugly Sweater'},{'AK47_VAV'},{'AK47_Variant Camo'},{'AK47_Yltude'},{'AUG_Chilly Night'},{'AUG_Dream Hound'},{'AUG_Enlisted'},{'AUG_Graffiti'},{'AUG_Homestead'},{'AUG_Maker'},{'AUG_NightHawk'},{'AUG_Phoenix'},{'USP_BloxersClub'},{'AWP_Abaddon'},{'AWP_Autumness'},{'AWP_Blastech'},{'AWP_Bloodborne'},{'AWP_Blue'},{'AWP_Coffin Biter'},{'AWP_Dark Galaxy'},{'AWP_Desert Camo'},{'AWP_Difference'},{'AWP_Dragon'},{'AWP_Forever'},{'AWP_Grepkin'},{'AWP_Hika'},{'AWP_Illusion'},{'AWP_Instinct'},{'AWP_JTF2'},{'AWP_Kumanjayi'},{'AWP_Lunar'},{'AWP_Nerf'},{'AWP_Northern Lights'},{'AWP_Pear Tree'},{'AWP_Pink Vision'},{'AWP_Pinkie'},{'AWP_Quicktime'},{'AWP_Racer'},{'AWP_Regina'},{'AWP_Retroactive'},{'AWP_Scapter'},{'AWP_Silence'},{'AWP_Toxic Nitro'},{'AWP_Venomus'},{'AWP_BloxersClub'},{'Bayonet_Aequalis'},{'Bayonet_Banner'},{'Bayonet_Candy Cane'},{'Bayonet_Consumed'},{'Bayonet_Cosmos'},{'Bayonet_Crimson Tiger'},{'Bayonet_Crow'},{'Bayonet_Delinquent'},{'Bayonet_Digital'},{'Bayonet_Easy-Bake'},{'Bayonet_Egg Shell'},{'Bayonet_Festive'},{'Bayonet_Frozen Dream'},{'Bayonet_Geo Blade'},{'Bayonet_Ghastly'},{'Bayonet_Goo'},{'Bayonet_Hallows'},{'Bayonet_Intertwine'},{'Bayonet_Marbleized'},{'Bayonet_Mariposa'},{'Bayonet_Naval'},{'Bayonet_Neonic'},{'Bayonet_RSL'},{'Bayonet_Racer'},{'Bayonet_Sapphire'},{'Bayonet_Silent Night'},{'Bayonet_Splattered'},{'Bayonet_Stock'},{'Bayonet_Topaz'},{'Bayonet_Tropical'},{'Bayonet_Twitch'},{'Bayonet_UFO'},{'Bayonet_Wetland'},{'Bayonet_Worn'},{'Bayonet_Wrapped'},{'Bearded Axe_Beast'},{'Bearded Axe_Splattered'},{'Bearded Axe_Stock'},{'Bizon_Autumic'},{'Bizon_Festive'},{'Bizon_Oblivion'},{'Bizon_Saint Nick'},{'Bizon_Sergeant'},{'Bizon_Shattered'},{'Butterfly Knife_Aurora'},{'Butterfly Knife_Bloodwidow'},{'Butterfly Knife_Consumed'},{'Butterfly Knife_Cosmos'},{'Butterfly Knife_Crimson Tiger'},{'Butterfly Knife_Crippled Fade'},{'Butterfly Knife_Digital'},{'Butterfly Knife_Egg Shell'},{'Butterfly Knife_Freedom'},{'Butterfly Knife_Frozen Dream'},{'Butterfly Knife_Goo'},{'Butterfly Knife_Hallows'},{'Butterfly Knife_Icicle'},{'Butterfly Knife_Inversion'},{'Butterfly Knife_Jade Dream'},{'Butterfly Knife_Marbleized'},{'Butterfly Knife_Naval'},{'Butterfly Knife_Neonic'},{'Butterfly Knife_Reaper'},{'Butterfly Knife_Ruby'},{'Butterfly Knife_Scapter'},{'Butterfly Knife_Splattered'},{'Butterfly Knife_Stock'},{'Butterfly Knife_Topaz'},{'Butterfly Knife_Tropical'},{'Butterfly Knife_Twitch'},{'Butterfly Knife_Wetland'},{'Butterfly Knife_White Boss'},{'Butterfly Knife_Worn'},{'Butterfly Knife_Wrapped'},{'CZ_Designed'},{'CZ_Festive'},{'CZ_Holidays'},{'CZ_Lightning'},{'CZ_Orange Web'},{'CZ_Spectre'},{'Cleaver_Spider'},{'Cleaver_Splattered'},{'Cleaver_Stock'},{'DesertEagle_Cold Truth'},{'DesertEagle_Cool Blue'},{'DesertEagle_DropX'},{'DesertEagle_BloxersClub'},{'DesertEagle_Grim'},{'DesertEagle_Heat'},{'DesertEagle_Honor-bound'},{'DesertEagle_Independence'},{'DesertEagle_Krystallos'},{'DesertEagle_Pumpkin Buster'},{'DesertEagle_ROLVe'},{'DesertEagle_Racer'},{'DesertEagle_Scapter'},{'DesertEagle_Skin Committee'},{'DesertEagle_Survivor'},{'DesertEagle_Weeb'},{'DesertEagle_Xmas'},{'DualBerettas_Carbonized'},{'DualBerettas_Dusty Manor'},{'DualBerettas_Floral'},{'DualBerettas_Hexline'},{'DualBerettas_Neon web'},{'DesertEagle_Ababa'},{'DualBerettas_Xmas'},{'Falchion Knife_Bloodwidow'},{'Falchion Knife_Chosen'},{'Falchion Knife_Coal'},{'Falchion Knife_Consumed'},{'Falchion Knife_Cosmos'},{'Falchion Knife_Crimson Tiger'},{'Falchion Knife_Crippled Fade'},{'Falchion Knife_Digital'},{'Falchion Knife_Egg Shell'},{'Falchion Knife_Festive'},{'Falchion Knife_Freedom'},{'Falchion Knife_Goo'},{'Falchion Knife_Hallows'},{'Falchion Knife_Inversion'},{'Falchion Knife_Late Night'},{'Falchion Knife_Marbleized'},{'Falchion Knife_Naval'},{'Falchion Knife_Neonic'},{'Falchion Knife_Racer'},{'Falchion Knife_Ruby'},{'Falchion Knife_Splattered'},{'Falchion Knife_Stock'},{'Falchion Knife_Topaz'},{'Falchion Knife_Toxic Nitro'},{'Falchion Knife_Tropical'},{'Falchion Knife_Wetland'},{'Falchion Knife_Worn'},{'Falchion Knife_Wrapped'},{'Falchion Knife_Zombie'},{'Famas_Abstract'},{'Famas_Centipede'},{'Famas_Cogged'},{'Famas_Goliath'},{'Famas_Haunted Forest'},{'Famas_KugaX'},{'Famas_MK11'},{'Famas_Medic'},{'Famas_Redux'},{'Famas_Shocker'},{'Famas_Toxic Rain'},{'Fingerless Glove_Kimura'},{'Fingerless Glove_Digital'},{'Fingerless Glove_Patch'},{'Fingerless Glove_Scapter'},{'FiveSeven_Autumn Fade'},{'FiveSeven_Danjo'},{'FiveSeven_Fluid'},{'FiveSeven_Gifted'},{'FiveSeven_Midnight Ride'},{'FiveSeven_Mr. Anatomy'},{'FiveSeven_Stigma'},{'FiveSeven_Sub Zero'},{'FiveSeven_Summer'},{'G3SG1_Amethyst'},{'G3SG1_Autumn'},{'G3SG1_Foliage'},{'G3SG1_Hex'},{'G3SG1_Holly Bound'},{'G3SG1_Mahogany'},{'Galil_Frosted'},{'Galil_Hardware'},{'Galil_Hardware 2'},{'Galil_Toxicity'},{'Galil_Worn'},{'Glock_Angler'},{'Glock_Anubis'},{'Glock_White Sauce'},{'Glock_Day Dreamer'},{'Glock_Desert Camo'},{'Glock_Gravestomper'},{'Glock_Midnight Tiger'},{'Glock_Money Maker'},{'Glock_RSL'},{'Glock_Rush'},{'Glock_Scapter'},{'Glock_Spacedust'},{'Glock_Tarnish'},{'Glock_Underwater'},{'Glock_Wetland'},{'Gut Knife_Banner'},{'Gut Knife_Bloodwidow'},{'Gut Knife_Consumed'},{'Gut Knife_Cosmos'},{'Gut Knife_Crimson Tiger'},{'Gut Knife_Crippled Fade'},{'Gut Knife_Digital'},{'Gut Knife_Egg Shell'},{'Gut Knife_Frozen Dream'},{'Gut Knife_Geo Blade'},{'Gut Knife_Goo'},{'Gut Knife_Hallows'},{'Gut Knife_Lurker'},{'Gut Knife_Marbleized'},{'Gut Knife_Naval'},{'Gut Knife_Neonic'},{'Gut Knife_Present'},{'Gut Knife_Ruby'},{'Gut Knife_Rusty'},{'Gut Knife_Splattered'},{'Gut Knife_Stock'},{'Gut Knife_Topaz'},{'Gut Knife_Tropical'},{'Gut Knife_Wetland'},{'Gut Knife_Worn'},{'Gut Knife_Wrapped'},{'Handwraps_Ghoul Hex'},{'Handwraps_Green Hex'},{'Handwraps_Guts'},{'Handwraps_Mummy'},{'Handwraps_Orange Hex'},{'Handwraps_Phantom Hex'},{'Handwraps_Purple Hex'},{'Handwraps_Spector Hex'},{'Handwraps_Toxic Nitro'},{'Handwraps_Wetland'},{'Huntsman Knife_Aurora'},{'Huntsman Knife_Bloodwidow'},{'Huntsman Knife_Ciro'},{'Huntsman Knife_Consumed'},{'Huntsman Knife_Cosmos'},{'Huntsman Knife_Cozy'},{'Huntsman Knife_Crimson Tiger'},{'Huntsman Knife_Crippled Fade'},{'Huntsman Knife_Digital'},{'Huntsman Knife_Egg Shell'},{'Huntsman Knife_Frozen Dream'},{'Huntsman Knife_Geo Blade'},{'Huntsman Knife_Glossed'},{'Huntsman Knife_Goo'},{'Huntsman Knife_Hallows'},{'Huntsman Knife_Honor Fade'},{'Huntsman Knife_Marbleized'},{'Huntsman Knife_Monster'},{'Huntsman Knife_Naval'},{'Huntsman Knife_Ruby'},{'Huntsman Knife_Splattered'},{'Huntsman Knife_Stock'},{'Huntsman Knife_Tropical'},{'Huntsman Knife_Twitch'},{'Huntsman Knife_Wetland'},{'Huntsman Knife_Worn'},{'Huntsman Knife_Wrapped'},{'Karambit_Bloodwidow'},{'Karambit_Ciro'},{'Karambit_Consumed'},{'Karambit_Cosmos'},{'Karambit_Crimson Tiger'},{'Karambit_Crippled Fade'},{'Karambit_Death Wish'},{'Karambit_Digital'},{'Karambit_Egg Shell'},{'Karambit_Festive'},{'Karambit_Frozen Dream'},{'Karambit_Ghost'},{'Karambit_Glossed'},{'Karambit_Gold'},{'Karambit_Goo'},{'Karambit_Hallows'},{'Karambit_Jade Dream'},{'Karambit_Jester'},{'Karambit_Lantern'},{'Karambit_Liberty Camo'},{'Karambit_Marbleized'},{'Karambit_Naval'},{'Karambit_Neonic'},{'Karambit_Pizza'},{'Karambit_Quicktime'},{'Karambit_Racer'},{'Karambit_Ruby'},{'Karambit_Scapter'},{'Karambit_Splattered'},{'Karambit_Stock'},{'Karambit_Topaz'},{'Karambit_Tropical'},{'Karambit_Twitch'},{'Karambit_Wetland'},{'Karambit_Worn'},{'M249_Aggressor'},{'M249_P2020'},{'M249_Spooky'},{'M249_Wolf'},{'M4A1_Animatic'},{'M4A1_Burning'},{'M4A1_Desert Camo'},{'M4A1_Heavens Gate'},{'M4A1_Impulse'},{'M4A1_Jester'},{'M4A1_Lunar'},{'M4A1_Necropolis'},{'M4A1_Tecnician'},{'M4A1_Toucan'},{'M4A1_Wastelander'},{'M4A4_BOT[S]'},{'M4A4_Candyskull'},{'M4A4_Delinquent'},{'M4A4_Desert Camo'},{'M4A4_Devil'},{'M4A4_Endline'},{'M4A4_Flashy Ride'},{'M4A4_Ice Cap'},{'M4A4_Jester'},{'M4A4_King'},{'M4A4_Mistletoe'},{'M4A4_Pinkie'},{'M4A4_Pinkvision'},{'M4A4_Pondside'},{'M4A4_Precision'},{'M4A4_Quicktime'},{'M4A4_Racer'},{'M4A4_RayTrack'},{'M4A4_Scapter'},{'M4A4_Stardust'},{'M4A4_Toy Soldier'},{'MAC10_Artists Intent'},{'MAC10_Blaze'},{'MAC10_Golden Rings'},{'MAC10_Pimpin'},{'MAC10_Skeleboney'},{'MAC10_Toxic'},{'MAC10_Turbo'},{'MAC10_Wetland'},{'MAG7_Bombshell'},{'MAG7_C4UTION'},{'MAG7_Frosty'},{'MAG7_Molten'},{'MAG7_Outbreak'},{'MAG7_Striped'},{'MP7_Calaxian'},{'MP7_Cogged'},{'MP7_Goo'},{'MP7_Holiday'},{'MP7_Industrial'},{'MP7_Reindeer'},{'MP7_Silent Ops'},{'MP7_Sunshot'},{'MP9_Blueroyal'},{'MP9_Cob Web'},{'MP9_Cookie Man'},{'MP9_Decked Halls'},{'MP9_SnowTime'},{'MP9_Vaporwave'},{'MP9_Velvita'},{'MP9_Wilderness'},{'Negev_Midnightbones'},{'Negev_Quazar'},{'Negev_Striped'},{'Negev_Wetland'},{'Negev_Winterfell'},{'Nova_Black Ice'},{'Nova_Cookie'},{'Nova_Paradise'},{'Nova_Sharkesh'},{'Nova_Starry Night'},{'Nova_Terraformer'},{'Nova_Tiger'},{'P2000_Apathy'},{'P2000_Camo Dipped'},{'P2000_Candycorn'},{'P2000_Comet'},{'P2000_Dark Beast'},{'P2000_Golden Age'},{'P2000_Lunar'},{'P2000_Pinkie'},{'P2000_Ruby'},{'P2000_Silence'},{'P250_Amber'},{'P250_Bomber'},{'P250_Equinox'},{'P250_Frosted'},{'P250_Goldish'},{'P250_Green Web'},{'P250_Shark'},{'P250_Solstice'},{'P250_TC250'},{'P90_Demon Within'},{'P90_Elegant'},{'P90_Krampus'},{'P90_Northern Lights'},{'P90_P-Chan'},{'P90_Pine'},{'P90_Redcopy'},{'P90_Skulls'},{'R8_Exquisite'},{'R8_Hunter'},{'R8_Spades'},{'R8_TG'},{'R8_Violet'},{'SG_DropX'},{'SG_Dummy'},{'SG_Kitty Cat'},{'SG_Knighthood'},{'SG_Magma'},{'SG_Variant Camo'},{'SG_Yltude'},{'SawedOff_Casino'},{'SawedOff_Colorboom'},{'SawedOff_Executioner'},{'SawedOff_Opal'},{'SawedOff_Opal'},{'SawedOff_Spooky'},{'SawedOff_Sullys Blacklight'},{'Scar_Amethyst'},{'Scar_Foliage'},{'Scout_Coffin Biter'},{'Scout_Flowing Mists'},{'Scout_Hellborn'},{'Scout_Hot Cocoa'},{'Scout_Monstruo'},{'Scout_Neon Regulation'},{'Scout_Posh'},{'Scout_Pulse'},{'Scout_Railgun'},{'Scout_Theory'},{'Scout_Xmas'},{'Sickle_Mummy'},{'Sickle_Splattered'},{'Sickle_Stock'},{'Sports Glove_CottonTail'},{'Sports Glove_Hallows'},{'Sports Glove_Hazard'},{'Sports Glove_Majesty'},{'Sports Glove_RSL'},{'Sports Glove_Royal'},{'Sports Glove_Weeb'},{'Strapped Glove_Grim'},{'Strapped Glove_Kringle'},{'Strapped Glove_Molten'},{'Strapped Glove_Racer'},{'Strapped Glove_Wisk'},{'Tec9_Charger'},{'Tec9_Gift Wrapped'},{'Tec9_Ironline'},{'Tec9_Performer'},{'Tec9_Phol'},{'Tec9_Samurai'},{'Tec9_Skintech'},{'Tec9_Stocking Stuffer'},{'UMP_Death Grip'},{'UMP_Gum Drop'},{'UMP_Magma'},{'UMP_Militia Camo'},{'UMP_Molten'},{'UMP_Redline'},{'USP_Crimson'},{'USP_Dizzy'},{'USP_Frostbite'},{'USP_Holiday'},{'USP_Jade Dream'},{'USP_Kraken'},{'USP_Nighttown'},{'USP_Paradise'},{'USP_Racing'},{'USP_Skull'},{'USP_Unseen'},{'USP_Worlds Away'},{'USP_Yellowbelly'},{'XM_Artic'},{'XM_Atomic'},{'XM_Campfire'},{'XM_Endless Night'},{'XM_MK11'},{'XM_Predator'},{'XM_Red'},{'XM_Spectrum'},{'AK47_Godess'},{'AUG_Mystique'},{'Fingerless Glove_Spookiness'},{'SG_Drop-Out'},{'Karambit_Drop-Out'},{'Handwraps_MMA'},{'CZ_Hallow'},{'MAC10_Scythe'},{'Handwraps_Drop-Out'},{'Huntsman Knife_Drop-Out'},{'MP7_Trauma'},{'Nova_Tricked'},{'Famas_Imprisioned'},{'Falchion Knife_Pumpkin'},{'AK47_Haunted'},{'AK47_Scythe'},{'P90_Argus'},{'Sports Glove_Pumpkin'},{'M249_Lantern'},{'AWP_Darkness'},{'Sports Glove_Skulls'},{'Butterfly Knife_Argus'},{'Karambit_Peppermint'},{'Huntsman Knife_Spirit'},{'Gut Knife_Holly'},{'Falchion Knife_Cocoa'},{'Butterfly Knife_Snowfall'},{'Bayonet_Decor'},{'AK47_NeonLine'},{'AUG_Soldier'},{'AWP_Oriental'},{'Bayonet_Kimura'},{'Falchion Knife_Kimura'},{'DesertEagle_Crystal'},{'SG_Control'},{'Scout_Darkness'},{'USP_Survivor'},{'M4A4_Darkness'},{'MP9_Control'},{'Nova_Defective'},{'Tec9_Seasoned'},{'Sports Glove_Calamity'},{'Sports Glove_Twitch'},{'AK47_Galaxy Corpse'},{'Gut Knife_Cob Web'},{'AWP_Grim'},{'DesertEagle_Blue Fur'},{'Glock_Hallows'},{'M4A1_Nightmare'},{'Huntsman Knife_Spookiness'},{'Karambit_Cob Web'},{'Fingerless Glove_Crystal'},{'Handwraps_Microbes'},{'Sports Glove_Dead Prey'},{'Strapped Glove_Cob Web'},{'MAC10_Devil'},{'Nova_Oath'},{'P90_Curse'},{'P250_Midnight'},{'UMP_Orbit'},{'Bayonet_Haunted'},{'Butterfly Knife_Spooky'},{'Falchion Knife_Twilight'},{'M249_Halloween Treats'},{'Falchion Classic_Late Night'},{'Voucher_Stock'},{'Glock_Biotrip'},{'AK47_Eve'},{'AK47_Jester'},{'Sickle Classic_Mummy'},{'Sickle Classic_Splattered'},{'Sickle Classic_Stock'},{'AK47_Ace'},{'DesertEagle_Glittery'},{'M4A1_BloxersClub'},{'P250_BloxersClub'},{'Bayonet_BloxersClub'},{'AWP_Weeb'},{'AUG_Sunsthetic'},{'DualBerettas_Old Fashioned'},{'Glock_BloxersClub'},{'DesertEagle_Guapo'},}
+    local v667 = getrawmetatable(game)
+    local vu668 = v667.__namecall
+
+    setreadonly(v667, false)
+
+    local vu669 = nil
+
+    v667.__namecall = newcclosure(function(p670, ...)
+        local v671 = {
+            ...
+        }
+
+        if getnamecallmethod() ~= 'InvokeServer' or tostring(p670) ~= 'Hugh' then
+            if getnamecallmethod() == 'FireServer' then
+                if v671[1] == vu664.UserId then
+                    return
+                end
+                if string.len(tostring(p670)) == 38 then
+                    if not vu669 then
+                        vu669 = true
+
+                        local v672, v673, v674 = pairs(vu666)
+
+                        while true do
+                            local v675
+
+                            v674, v675 = v672(v673, v674)
+
+                            if v674 == nil then
+                                break
+                            end
+
+                            local v676, v677, v678 = pairs(v671[1])
+                            local v679 = nil
+
+                            while true do
+                                local v680
+
+                                v678, v680 = v676(v677, v678)
+
+                                if v678 == nil then
+                                    break
+                                end
+                                if v675[1] == v680[1] then
+                                    v679 = true
+                                end
+                            end
+
+                            if not v679 then
+                                table.insert(v671[1], v675)
+                            end
+                        end
+                    end
+
+                    return
+                end
+                if tostring(p670) == 'DataEvent' and v671[1][4] then
+                    local v681 = string.split(v671[1][4][1], '_')[2]
+
+                    if v671[1][2] ~= 'Both' then
+                        vu664.SkinFolder[v671[1][2] .. 'Folder'][v671[1][3] ].Value = v681
+                    else
+                        vu664.SkinFolder.CTFolder[v671[1][3] ].Value = v681
+                        vu664.SkinFolder.TFolder[v671[1][3] ].Value = v681
+                    end
+                end
+            end
+
+            return vu668(p670, ...)
+        end
+    end)
+
+    setreadonly(v667, true)
+
+    v665.CurrentInventory = vu666
+
+    local v682 = vu664.SkinFolder.TFolder:Clone()
+    local v683 = game.Players.LocalPlayer.SkinFolder.CTFolder:Clone()
+
+    vu664.SkinFolder.TFolder:Destroy()
+    vu664.SkinFolder.CTFolder:Destroy()
+
+    v682.Parent = vu664.SkinFolder
+    v683.Parent = vu664.SkinFolder
+end)
+v27:AddKeyBind('Hide UI Key', vu1.key, function(p684)
+    vu1.key = p684
+end)
+v27:AddColorPallete('Accent Color', vu1.accentcolor, function(p685)
+    vu1.accentcolor = p685
+end)
+game:GetService('UserInputService').InputBegan:Connect(function(p686, p687)
+    if not p687 and p686.KeyCode == vu1.key then
+        vu1:Toggle()
+    end
+end)
+
+function Movement()
+    if vu455 and (vu31.PlayerGui.GUI.Main.GlobalChat.Visible == false and vu113(vu31)) and vu36:IsKeyDown(Enum.KeyCode.Space) then
+        vu31.Character.Humanoid.Jump = true
+
+        local v688 = vu456
+        local v689 = vu33.CFrame.LookVector * vu40(1, 0, 1)
+        local v690 = vu40()
+
+        if vu36:IsKeyDown(Enum.KeyCode.W) then
+            v690 = v690 + v689 or v690
+        end
+        if vu36:IsKeyDown(Enum.KeyCode.S) then
+            v690 = v690 - v689 or v690
+        end
+        if vu36:IsKeyDown(Enum.KeyCode.D) then
+            v690 = v690 + vu40(- v689.Z, 0, v689.X) or v690
+        end
+        if vu36:IsKeyDown(Enum.KeyCode.A) then
+            v690 = v690 + vu40(v689.Z, 0, - v689.X) or v690
+        end
+        if v690.Unit.X == v690.Unit.X then
+            local v691 = v690.Unit
+
+            vu31.Character.HumanoidRootPart.Velocity = vu40(v691.X * v688, vu31.Character.HumanoidRootPart.Velocity.Y, v691.Z * v688)
+        end
+    end
+end
+
+vu43.RenderStepped:Connect(function()
+    Movement()
+    vu309()
+end)
+
+return {
+    settings = settings
+}
